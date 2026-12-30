@@ -3,14 +3,462 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1" name="viewport">
-<title>Pifuriki (2026)</title>
+<title>Pifuriki (2026) 1</title>
 <style title="Twine CSS">@keyframes appear{0%{opacity:0}to{opacity:1}}@keyframes fade-in-out{0%,to{opacity:0}50%{opacity:1}}@keyframes rumble{25%{top:-0.1em}75%{top:.1em}0%,to{top:0px}}@keyframes shudder{25%{left:.1em}75%{left:-0.1em}0%,to{left:0px}}@keyframes buoy{25%{top:.25em}75%{top:-0.25em}0%,to{top:0px}}@keyframes sway{25%{left:.25em}75%{left:-0.25em}0%,to{left:0px}}@keyframes pulse{0%{transform:scale(0, 0)}20%{transform:scale(1.2, 1.2)}40%{transform:scale(0.9, 0.9)}60%{transform:scale(1.05, 1.05)}80%{transform:scale(0.925, 0.925)}to{transform:scale(1, 1)}}@keyframes zoom-in{0%{transform:scale(0, 0)}to{transform:scale(1, 1)}}@keyframes shudder-in{0%,to{transform:translateX(0em)}5%,25%,45%{transform:translateX(-1em)}15%,35%,55%{transform:translateX(1em)}65%{transform:translateX(-0.6em)}75%{transform:translateX(0.6em)}85%{transform:translateX(-0.2em)}95%{transform:translateX(0.2em)}}@keyframes rumble-in{0%,to{transform:translateY(0em)}5%,25%,45%{transform:translateY(-1em)}15%,35%,55%{transform:translateY(1em)}65%{transform:translateY(-0.6em)}75%{transform:translateY(0.6em)}85%{transform:translateY(-0.2em)}95%{transform:translateY(0.2em)}}@keyframes fidget{0%,8.1%,82.1%,31.1%,38.1%,44.1%,40.1%,47.1%,74.1%,16.1%,27.1%,72.1%,24.1%,95.1%,6.1%,36.1%,20.1%,4.1%,91.1%,14.1%,87.1%,to{left:0px;top:0px}8%,82%,31%,38%,44%{left:-1px}40%,47%,74%,16%,27%{left:1px}72%,24%,95%,6%,36%{top:-1px}20%,4%,91%,14%,87%{top:1px}}@keyframes slide-right{0%{transform:translateX(-100vw)}}@keyframes slide-left{0%{transform:translateX(100vw)}}@keyframes slide-up{0%{transform:translateY(100vh)}}@keyframes slide-down{0%{transform:translateY(-100vh)}}@keyframes fade-right{0%{opacity:0;transform:translateX(-1em)}to{opacity:1}}@keyframes fade-left{0%{opacity:0;transform:translateX(1em)}to{opacity:1}}@keyframes fade-up{0%{opacity:0;transform:translateY(1em)}to{opacity:1}}@keyframes fade-down{0%{opacity:0;transform:translateY(-1em)}to{opacity:1}}@keyframes flicker{0%,29%,31%,63%,65%,77%,79%,86%,88%,91%,93%{opacity:0}30%{opacity:.2}64%{opacity:.4}78%{opacity:.6}87%{opacity:.8}92%,to{opacity:1}}@keyframes blur{0%{filter:blur(2rem);opacity:0}25%{opacity:1}to{filter:blur(0rem);opacity:1}}.dom-debug-mode tw-story,.dom-debug-mode tw-passage,.dom-debug-mode tw-sidebar,.dom-debug-mode tw-include,.dom-debug-mode tw-hook,.dom-debug-mode tw-expression,.dom-debug-mode tw-link,.dom-debug-mode tw-dialog,.dom-debug-mode tw-columns,.dom-debug-mode tw-column,.dom-debug-mode tw-align{outline:1px solid #f5a3da;min-height:32px;display:block !important}.dom-debug-mode tw-story::before,.dom-debug-mode tw-passage::before,.dom-debug-mode tw-sidebar::before,.dom-debug-mode tw-include::before,.dom-debug-mode tw-hook::before,.dom-debug-mode tw-expression::before,.dom-debug-mode tw-link::before,.dom-debug-mode tw-dialog::before,.dom-debug-mode tw-columns::before,.dom-debug-mode tw-column::before,.dom-debug-mode tw-align::before{position:absolute;top:0;left:0;height:16px;background-color:#f5a3da;color:#000;font-size:16px;font-weight:normal;font-style:normal;font-family:monospace;display:inline-block;line-height:100%;white-space:pre;z-index:999997}.dom-debug-mode tw-story:hover,.dom-debug-mode tw-passage:hover,.dom-debug-mode tw-sidebar:hover,.dom-debug-mode tw-include:hover,.dom-debug-mode tw-hook:hover,.dom-debug-mode tw-expression:hover,.dom-debug-mode tw-link:hover,.dom-debug-mode tw-dialog:hover,.dom-debug-mode tw-columns:hover,.dom-debug-mode tw-column:hover,.dom-debug-mode tw-align:hover{outline:1px solid #fc9}.dom-debug-mode tw-story:hover::before,.dom-debug-mode tw-passage:hover::before,.dom-debug-mode tw-sidebar:hover::before,.dom-debug-mode tw-include:hover::before,.dom-debug-mode tw-hook:hover::before,.dom-debug-mode tw-expression:hover::before,.dom-debug-mode tw-link:hover::before,.dom-debug-mode tw-dialog:hover::before,.dom-debug-mode tw-columns:hover::before,.dom-debug-mode tw-column:hover::before,.dom-debug-mode tw-align:hover::before{background-color:#fc9;transition:background-color 1s}.dom-debug-mode tw-passage,.dom-debug-mode tw-include,.dom-debug-mode tw-hook,.dom-debug-mode tw-expression,.dom-debug-mode tw-link,.dom-debug-mode tw-dialog,.dom-debug-mode tw-columns,.dom-debug-mode tw-column,.dom-debug-mode tw-align{padding:1em;margin:0}.dom-debug-mode tw-story::before{content:'<tw-story tags="' attr(tags) '">'}.dom-debug-mode tw-passage::before{top:-16px;content:'<tw-passage tags="' attr(tags) '">'}.dom-debug-mode tw-sidebar::before{top:-16px;content:"<tw-sidebar>"}.dom-debug-mode tw-hook::before{content:'<tw-hook name="' attr(name) '">'}.dom-debug-mode tw-expression::before{content:'<tw-expression name="' attr(name) '">'}.dom-debug-mode tw-link::before{content:'<tw-link name="' attr(name) '">'}.dom-debug-mode tw-dialog::before{content:"<tw-dialog>"}.dom-debug-mode tw-columns::before{content:"<tw-columns>"}.dom-debug-mode tw-column::before{content:"<tw-column>"}.dom-debug-mode tw-align::before{content:"<tw-align>"}.dom-debug-mode tw-include::before{content:'<tw-include type="' attr(type) '" name="' attr(name) '">'}tw-open-button[goto]{display:none}.debug-mode tw-open-button[replay],.debug-mode tw-open-button[goto]{display:inline}.debug-mode tw-expression{display:inline-block !important}.debug-mode tw-expression[type=variable]::after{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"$" attr(name)}.debug-mode tw-expression[type=tempVariable]::after{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"_" attr(name)}.debug-mode tw-expression[return=boolean]{background-color:rgba(179,179,179,.2)}.debug-mode tw-expression[return=array]{background-color:rgba(255,102,102,.2)}.debug-mode tw-expression[return=dataset]{background-color:rgba(255,128,0,.2)}.debug-mode tw-expression[return=number]{background-color:rgba(255,179,102,.2)}.debug-mode tw-expression[return=datamap]{background-color:rgba(255,255,102,.2)}.debug-mode tw-expression[return=changer]{background-color:rgba(179,255,102,.2)}.debug-mode tw-expression[return=lambda]{background-color:rgba(102,255,102,.2)}.debug-mode tw-expression[return=hookname]{background-color:rgba(102,255,204,.2)}.debug-mode tw-expression[return=string]{background-color:rgba(102,255,255,.2)}.debug-mode tw-expression[return=datatype]{background-color:rgba(102,153,255,.2)}.debug-mode tw-expression[return=gradient],.debug-mode tw-expression[return=colour]{background-color:rgba(204,102,255,.2)}.debug-mode tw-expression[return=instant],.debug-mode tw-expression[return=macro]{background-color:rgba(240,117,199,.2)}.debug-mode tw-expression[return=command]{background-color:rgba(153,153,255,.2)}.debug-mode tw-expression.false{background-color:rgba(255,0,0,.2) !important}.debug-mode tw-expression[type=macro]::before{content:"(" attr(name) ":)";padding:0 .5rem;font-size:1rem;vertical-align:middle;line-height:normal;background-color:inherit;border:1px solid rgba(255,255,255,.5)}.debug-mode tw-expression[title]:not([title=""]){cursor:help}.debug-mode tw-hook{background-color:rgba(0,85,255,.1) !important}.debug-mode tw-hook::before{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"["}.debug-mode tw-hook::after{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"]"}.debug-mode tw-hook[name]::after{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"]<" attr(name) "|"}.debug-mode tw-pseudo-hook{background-color:rgba(255,170,0,.1) !important}.debug-mode tw-collapsed::before{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"{"}.debug-mode tw-collapsed::after{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"}"}.debug-mode tw-verbatim::before,.debug-mode tw-verbatim::after{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:"`"}.debug-mode tw-align[style*="text-align: center"]{background:linear-gradient(to right, hsla(14, 100%, 87%, 0) 0%, hsla(14, 100%, 87%, 0.25) 50%, hsla(14, 100%, 87%, 0) 100%)}.debug-mode tw-align[style*="text-align: left"]{background:linear-gradient(to right, hsla(14, 100%, 87%, 0.25) 0%, hsla(14, 100%, 87%, 0) 100%)}.debug-mode tw-align[style*="text-align: right"]{background:linear-gradient(to right, hsla(14, 100%, 87%, 0) 0%, hsla(14, 100%, 87%, 0.25) 100%)}.debug-mode tw-column{background-color:rgba(189,228,255,.2)}.debug-mode tw-enchantment{animation:enchantment .5s infinite;border:1px solid}.debug-mode tw-link::after,.debug-mode tw-broken-link::after{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:attr(passage-name)}.debug-mode tw-include{background-color:rgba(204,128,51,.1)}.debug-mode tw-include::before{font-size:.8rem;padding-left:.2rem;padding-right:.2rem;vertical-align:top;content:attr(type) ' "' attr(name) '"'}.debug-dialogs tw-backdrop:not(.eval-replay):not(.harlowe-crash){pointer-events:none;opacity:.1}tw-eval-replay tw-eval-code,tw-eval-replay tw-eval-explanation{max-height:20vh;overflow:auto;margin:10px auto}tw-eval-replay tw-eval-code{display:block;font-family:monospace;padding-bottom:1ex;border-bottom:2px solid gray}tw-eval-replay tw-eval-explanation{display:block;text-align:center}tw-eval-replay tw-eval-explanation>code{white-space:pre-wrap}tw-eval-replay tw-eval-explanation>code.from-block{width:40%;display:inline-block;text-align:left;max-height:4em;overflow-wrap:anywhere;overflow-y:scroll}tw-eval-replay tw-eval-explanation>code.from-block~.to-desc{width:calc(40% - 2em);margin-left:2em;display:inline-block}tw-eval-replay tw-eval-explanation>code.from-block+span::after{content:"..."}tw-eval-replay tw-eval-explanation>code.from-inline{text-align:right}tw-eval-replay tw-eval-explanation>:nth-child(2){white-space:pre}tw-eval-replay tw-eval-explanation>.to-desc{text-align:left}tw-eval-replay tw-eval-explanation>table{width:100%;margin-top:1em}tw-eval-replay tw-eval-explanation>table td{white-space:pre-wrap !important;word-wrap:anywhere}tw-eval-replay tw-eval-reason{text-align:center;font-size:80%;font-style:italic;display:block}tw-eval-replay tw-eval-it{text-align:center;font-size:80%;display:block}tw-eval-replay tw-dialog-links{display:-ms-flexbox;display:flex;-ms-flex-pack:distribute;justify-content:space-around}@keyframes enchantment{0%,to{border-color:#ffb366}50%{border-color:#6fc}}tw-debugger{position:fixed;box-sizing:border-box;bottom:0;right:0;z-index:999999;min-width:14em;min-height:1em;padding:0em .5em .5em 1em;font-size:1.25em;font-family:sans-serif;color:#262626;background-color:#fff;border-left:solid #262626 2px;border-top:solid #262626 2px;border-top-left-radius:.5em;opacity:1}tw-debugger.fade-panel:not(:hover){opacity:.33}tw-debugger.theme-dark{color:#d9d9d9;background-color:#000}tw-debugger.theme-dark{border-color:#d9d9d9 rgba(0,0,0,0) rgba(0,0,0,0) #d9d9d9}tw-debugger select{margin-right:1em;width:12em}tw-debugger button,tw-debugger tw-link{border-radius:3px;border:solid #999 1px;margin:auto 4px;color:#262626;background-color:#fff;cursor:pointer}tw-debugger button.enabled,tw-debugger tw-link.enabled{color:#000;background-color:#d9d9d9;box-shadow:inset #999 3px 5px .5em}tw-debugger.theme-dark button,tw-debugger.theme-dark tw-link{color:#d9d9d9;background-color:#000;border-color:#666}tw-debugger.theme-dark button.enabled,tw-debugger.theme-dark tw-link.enabled{color:#e6e6e6;background-color:#424242;box-shadow:inset #666 3px 5px .5em}tw-debugger button{font-size:1em;overflow-x:hidden;text-overflow:ellipsis;white-space:pre}tw-debugger tw-link{font-size:1.25em;border-radius:16px;border-style:solid;border-width:2px;text-align:center;padding:0px 8px;display:block}tw-debugger tw-link:hover{border-color:#262626;color:#262626}tw-debugger.theme-dark tw-link:hover{border-color:#d9d9d9;color:#d9d9d9}tw-debugger tw-dialog{background-color:#fff;color:#000;font-size:1.25em}tw-debugger.theme-dark tw-dialog{background-color:#000;color:#e6e6e6}tw-debugger .panel{display:-ms-flexbox;display:flex;-ms-flex-direction:column;flex-direction:column;position:absolute;bottom:100%;left:-2px;right:0;padding:1em;overflow-y:scroll;overflow-x:hidden;border:inherit;box-sizing:content-box;background-color:#fff;border-bottom:solid #999 2px;border-top-left-radius:.5em;border-bottom-left-radius:.5em;font-size:.8em}tw-debugger .panel:empty,tw-debugger .panel[hidden]{display:none}tw-debugger.theme-dark .panel{background-color:#000;border-bottom-color:#666}tw-debugger .panel-source .panel-row-buttons{width:2rem}tw-debugger .panel-source .source-tags{width:20%;font-style:italic}tw-debugger .panel-row-source td{font-family:monospace;font-size:1rem;white-space:pre-wrap;overflow-wrap:anywhere;max-height:8rem;padding:1rem}tw-debugger .panel-rows{width:100%;overflow-x:scroll}tw-debugger .panel-rows>*{display:table-row}tw-debugger .panel-rows>div:nth-of-type(2n){background-color:#e6e6e6}tw-debugger .panel-tools .panel-rows>*,tw-debugger .panel-options .panel-rows>*{margin-top:.4rem;display:block}tw-debugger.theme-dark .panel-rows>div:nth-of-type(2n){background-color:#212121}tw-debugger .panel-row-buttons{text-align:right}tw-debugger .panel-variables .panel-rows:empty::before{content:"~ No variables ~";font-style:italic;color:#575757;text-align:center}tw-debugger .panel-enchantments .panel-rows:empty::before{content:"~ No enchantments ~";font-style:italic;color:#575757;text-align:center}tw-debugger .panel-errors .panel-rows:empty::before{content:"~ No errors... for now. ~";font-style:italic;color:#575757;text-align:center}tw-debugger .panel-errors .panel-rows:empty+.panel-errors-bottom{display:none}tw-debugger.theme-dark .panel-variables .panel-rows:empty::before,tw-debugger.theme-dark .panel-enchantments .panel-rows:empty::before,tw-debugger.theme-dark .panel-errors .panel-rows:empty::before{color:#a8a8a8}tw-debugger .panel-rows:empty+.panel-variables-bottom{display:none}tw-debugger th[data-col]{text-decoration:underline;cursor:pointer}tw-debugger th[data-col][data-order=asc]::after{content:"↓"}tw-debugger th[data-col][data-order=desc]::after{content:"↑"}tw-debugger .panel-storylets:not(.panel-exclusive) .storylet-exclusive,tw-debugger .panel-storylets:not(.panel-urgent) .storylet-urgent{display:none}tw-debugger .storylet-exclusive,tw-debugger .storylet-urgent,tw-debugger .storylet-open{text-align:center}tw-debugger .panel-variables-bottom{padding-top:5px}tw-debugger .enchantment-row{min-height:1.5em}tw-debugger .variable-path{opacity:.4}tw-debugger .temporary-variable-scope,tw-debugger .enchantment-local{font-family:sans-serif;font-weight:normal;opacity:.8;font-size:.75em}tw-debugger .temporary-variable-scope:not(:empty)::before,tw-debugger .enchantment-local:not(:empty)::before{content:" in "}tw-debugger .variable-name,tw-debugger .enchantment-name{font-family:monospace;font-weight:bold}tw-debugger .variable-type{color:#575757;font-weight:normal;text-overflow:ellipsis;overflow:hidden;max-width:10em}tw-debugger.theme-dark .variable-type{color:#a8a8a8}tw-debugger .error-row{display:table-row;background-color:rgba(230,101,204,.3)}tw-debugger .error-row:nth-of-type(2n){background-color:rgba(237,145,219,.3)}tw-debugger .error-row>*{display:table-cell;padding:.25em .5em}tw-debugger .error-row .error-message[title]:not([title=""]){cursor:help}tw-debugger .error-row .error-passage{color:#575757}tw-debugger.theme-dark .error-row .error-passage{color:#a8a8a8}tw-debugger .storylet-row{background-color:rgba(193,240,225,.3)}tw-debugger .storylet-row:nth-child(2n){background-color:rgba(152,231,204,.3)}tw-debugger .storylet-row.storylet-closed{font-style:italic;background-color:#fff}tw-debugger .storylet-row.storylet-closed:nth-child(2n){background-color:#e6e6e6}tw-debugger .storylet-row.storylet-closed>:not(.storylet-lambda){opacity:.6}.storylet-error tw-debugger .storylet-row{background-color:rgba(230,101,204,.3)}.storylet-error tw-debugger .storylet-row:nth-child(2n){background-color:rgba(237,145,219,.3)}tw-debugger .storylet-row .storylet-name,tw-debugger .storylet-row .storylet-value{display:inline-block;width:50%}tw-debugger .storylet-row .storylet-lambda{font-family:monospace;font-size:1rem;white-space:pre-wrap;overflow-wrap:anywhere}tw-debugger.theme-dark .storylet-row.storylet-closed{background-color:#000}tw-debugger.theme-dark .storylet-row.storylet-closed:nth-child(2n){background-color:#212121}tw-debugger .tabs{padding-bottom:.5em}tw-debugger .tab{border-radius:0px 0px .5em .5em;border-top:none;top:-2px}tw-debugger .resizer-h{position:absolute;height:14em;border-left:2px solid #999;border-right:2px solid #999;top:10px;left:4px;width:8px;cursor:ew-resize}tw-debugger.theme-dark .resizer-h{border-color:rgba(0,0,0,0) #666}tw-debugger .resizer-v{position:absolute;height:8px;border-top:2px solid #999;border-bottom:2px solid #999;margin-bottom:4px;top:4px;left:10px;width:95%;cursor:ns-resize;box-sizing:border-box}tw-debugger.theme-dark .resizer-v{border-color:#666 rgba(0,0,0,0)}tw-debugger mark{color:inherit;background-color:rgba(101,230,230,.3) !important}tw-dialog{z-index:999997;border:#fff solid 2px;padding:2em;color:#fff;background-color:#000;display:block}@media(min-width: 576px){tw-dialog{max-width:50vw}}tw-dialog input[type=text]{font-size:inherit;width:100%;border:solid #fff !important}tw-dialog-links{text-align:right;display:-ms-flexbox;display:flex;-ms-flex-pack:end;justify-content:flex-end}tw-backdrop{z-index:999996;position:fixed;top:0;left:0;right:0;bottom:0;background-color:rgba(0,0,0,.8);display:-ms-flexbox;display:flex;-ms-flex-align:center;align-items:center;-ms-flex-pack:center;justify-content:center}tw-backdrop~tw-backdrop{display:none}tw-link,.enchantment-link{cursor:pointer;color:#4169e1;font-weight:bold;text-decoration:none;transition:color .2s ease-in-out}tw-passage [style^=color] tw-link:not(:hover),tw-passage [style*=" color"] tw-link:not(:hover),tw-passage [style^=color][hover=true] tw-link:hover,tw-passage [style*=" color"][hover=true] tw-link:hover,tw-passage [style^=color] .enchantment-link:not(:hover),tw-passage [style*=" color"] .enchantment-link:not(:hover),tw-passage [style^=color][hover=true] .enchantment-link:hover,tw-passage [style*=" color"][hover=true] .enchantment-link:hover{color:inherit}tw-link:hover,.enchantment-link:hover{color:#00bfff}tw-link:active,.enchantment-link:active{color:#dd4b39}.visited{color:#6941e1}tw-passage [style^=color] .visited:not(:hover),tw-passage [style*=" color"] .visited:not(:hover),tw-passage [style^=color][hover=true] .visited:hover,tw-passage [style*=" color"][hover=true] .visited:hover{color:inherit}.visited:hover{color:#e3e}tw-broken-link{color:#933;border-bottom:2px solid #933;cursor:not-allowed}tw-passage [style^=color] tw-broken-link:not(:hover),tw-passage [style*=" color"] tw-broken-link:not(:hover),tw-passage [style^=color][hover=true] tw-broken-link:hover,tw-passage [style*=" color"][hover=true] tw-broken-link:hover{color:inherit}tw-link.enchantment-mouseover,.link.enchantment-mouseover,tw-expression.enchantment-mouseover>tw-link{color:inherit;font-weight:inherit;transition:none;cursor:inherit;border-bottom:2px dashed #999}tw-link.enchantment-mouseover:hover,tw-link.enchantment-mouseover:active,.link.enchantment-mouseover:hover,.link.enchantment-mouseover:active,tw-expression.enchantment-mouseover>tw-link:hover,tw-expression.enchantment-mouseover>tw-link:active{color:inherit}tw-link.enchantment-mouseover.enchantment-button,.link.enchantment-mouseover.enchantment-button,tw-expression.enchantment-mouseover>tw-link.enchantment-button{border-style:dashed}tw-link.enchantment-mouseout,.link.enchantment-mouseout,tw-expression.enchantment-mouseout>tw-link{color:inherit;font-weight:inherit;transition:none;cursor:inherit;border:rgba(64,149,191,.6) 1px solid;border-radius:.2em}tw-link.enchantment-mouseout:hover,tw-link.enchantment-mouseout:active,.link.enchantment-mouseout:hover,.link.enchantment-mouseout:active,tw-expression.enchantment-mouseout>tw-link:hover,tw-expression.enchantment-mouseout>tw-link:active{color:inherit}tw-link.enchantment-mouseout:hover,.link.enchantment-mouseout:hover,tw-expression.enchantment-mouseout>tw-link:hover{background-color:rgba(175,197,207,.75);border:rgba(0,0,0,0) 1px solid}tw-link.enchantment-dblclick,.link.enchantment-dblclick,tw-expression.enchantment-dblclick>tw-link{color:inherit;font-weight:inherit;transition:none;cursor:inherit;cursor:pointer;border:2px solid #999;border-radius:0}tw-link.enchantment-dblclick:hover,tw-link.enchantment-dblclick:active,.link.enchantment-dblclick:hover,.link.enchantment-dblclick:active,tw-expression.enchantment-dblclick>tw-link:hover,tw-expression.enchantment-dblclick>tw-link:active{color:inherit}tw-link.enchantment-dblclick:active,.link.enchantment-dblclick:active,tw-expression.enchantment-dblclick>tw-link:active{background-color:#999}tw-link.enchantment-button,.link.enchantment-button,.enchantment-button:not(.link) tw-link,.enchantment-button:not(.link) .link{border-radius:16px;border-style:solid;border-width:2px;text-align:center;padding:0px 8px;display:block}.enchantment-button{display:block}.enchantment-clickblock{cursor:pointer;width:100%;height:100%;display:block}.enchantment-clickblock>:not(tw-enchantment)::after{content:"";width:100%;height:100%;top:0;left:0;display:block;box-sizing:border-box;position:absolute;pointer-events:none;color:rgba(65,105,225,.5);transition:color .2s ease-in-out}.enchantment-clickblock>:not(tw-enchantment):hover::after{color:rgba(0,191,255,.5)}.enchantment-clickblock>:not(tw-enchantment):active::after{color:rgba(222,78,59,.5)}.enchantment-clickblock>:not(tw-enchantment)::after{box-shadow:inset 0 0 0 .5vmax}.enchantment-clickblock>tw-passage::after,.enchantment-clickblock>tw-sidebar::after{box-shadow:0 0 0 .5vmax}.enchantment-mouseoverblock>:not(tw-enchantment)::after{content:"";width:100%;height:100%;top:0;left:0;display:block;box-sizing:border-box;position:absolute;pointer-events:none;border:2px dashed #999}.enchantment-mouseoutblock>:not(tw-enchantment)::after{content:"";width:100%;height:100%;top:0;left:0;display:block;box-sizing:border-box;position:absolute;pointer-events:none;border:rgba(64,149,191,.6) 2px solid}.enchantment-mouseoutblock:hover>:not(tw-enchantment)::after{content:"";width:100%;height:100%;top:0;left:0;display:block;box-sizing:border-box;position:absolute;pointer-events:none;background-color:rgba(175,197,207,.75);border:rgba(0,0,0,0) 2px solid;border-radius:.2em}.enchantment-dblclickblock>:not(tw-enchantment)::after{content:"";width:100%;height:100%;top:0;left:0;display:block;box-sizing:border-box;position:absolute;pointer-events:none;cursor:pointer;border:2px solid #999}tw-dialog-links{padding-top:1.5em}tw-dialog-links tw-link{border-radius:16px;border-style:solid;border-width:2px;text-align:center;padding:0px 8px;display:block;display:inline-block}html{margin:0;height:100%;overflow-x:hidden}*,:before,:after{position:relative;box-sizing:inherit}body{margin:0;height:100%}tw-storydata{display:none}tw-story{display:-ms-flexbox;display:flex;-ms-flex-direction:column;flex-direction:column;font:100% Georgia,serif;box-sizing:border-box;width:100%;min-height:100%;font-size:1.5em;line-height:1.5em;padding:5% 5%;overflow:hidden;background-color:#000;color:#fff}tw-story [style*=content-box] *{box-sizing:border-box}@media(min-width: 576px){tw-story{padding:5% 20%}}tw-story tw-consecutive-br{display:block;height:1.6ex;visibility:hidden}tw-story select{background-color:rgba(0,0,0,0);font:inherit;border-style:solid;padding:2px}tw-story select:not([disabled]){color:inherit}tw-story textarea{resize:none;background-color:rgba(0,0,0,0);font:inherit;color:inherit;border-style:none;padding:2px}tw-story input[type=text]{background-color:rgba(0,0,0,0);font:inherit;color:inherit;border-style:none}tw-story input[type=checkbox]{transform:scale(1.5);margin:0 .5em .5em .5em;vertical-align:middle}tw-story tw-noscript{animation:appear .8s}tw-passage{display:block}tw-sidebar{text-align:center;display:-ms-flexbox;display:flex;-ms-flex-pack:justify;justify-content:space-between}@media(min-width: 576px){tw-sidebar{left:-5em;width:3em;position:absolute;-ms-flex-direction:column;flex-direction:column}tw-enchantment[style*=width]>tw-sidebar{width:inherit}}tw-icon{display:inline-block;margin:.5em 0;font-size:66px;font-family:"Verdana",sans-serif}tw-icon[alt]{opacity:.2;cursor:pointer}tw-icon[alt]:hover{opacity:.4}tw-icon[data-label]::after{font-weight:bold;content:attr(data-label);font-size:20px;bottom:-20px;left:-50%;white-space:nowrap}tw-meter{display:block}tw-hook:empty,tw-expression:empty{display:none}tw-error{display:inline-block;border-radius:.2em;padding:.2em;font-size:1rem;cursor:help;white-space:pre-wrap}tw-error.error{background-color:rgba(223,58,190,.6);color:#fff}tw-error.warning{background-color:rgba(223,140,58,.6);color:#fff;display:none}.debug-mode tw-error.warning{display:inline}tw-error-explanation{display:block;font-size:.8rem;line-height:1rem}tw-open-button,tw-folddown{cursor:pointer;line-height:0em;border-radius:4px;border:1px solid rgba(255,255,255,.5);font-size:.8rem;margin:0 .2rem;padding:3px;white-space:pre}tw-folddown::after{content:"▶"}tw-folddown.open::after{content:"▼"}tw-open-button[replay]{display:none}tw-error tw-open-button,tw-eval-replay tw-open-button{display:inline !important}tw-open-button::after{content:attr(label)}tw-notifier{border-radius:.2em;padding:.2em;font-size:1rem;background-color:rgba(223,182,58,.4);display:none}.debug-mode tw-notifier{display:inline}tw-notifier::before{content:attr(message)}tw-colour{border:1px solid #000;display:inline-block;width:1em;height:1em}tw-enchantment:empty{display:none}h1{font-size:3em}h2{font-size:2.25em}h3{font-size:1.75em}h1,h2,h3,h4,h5,h6{line-height:1em;margin:.3em 0 .6em 0}pre{font-size:1rem;line-height:initial}small{font-size:70%}big{font-size:120%}mark{color:rgba(0,0,0,.6);background-color:#ff9}ins{color:rgba(0,0,0,.6);background-color:rgba(255,242,204,.5);border-radius:.5em;box-shadow:0em 0em .2em #ffe699;text-decoration:none}center{text-align:center;margin:0 auto;width:60%}blink{text-decoration:none;animation:fade-in-out 1s steps(1, end) infinite alternate}tw-align{display:block}tw-columns{display:-ms-flexbox;display:flex;-ms-flex-direction:row;flex-direction:row;-ms-flex-pack:justify;justify-content:space-between}.transition-in{animation:appear 0ms step-start}.transition-out{animation:appear 0ms step-end}[data-t8n^=dissolve].transition-in,[data-t8n=fade].transition-in{animation:appear .8s}[data-t8n^=dissolve].transition-out,[data-t8n=fade].transition-out{animation:appear .8s reverse}[data-t8n^=shudder].transition-in{display:inline-block !important;animation:shudder-in .8s}[data-t8n^=shudder].transition-out{display:inline-block !important;animation:shudder-in .8s reverse}[data-t8n^=rumble].transition-in{display:inline-block !important;animation:rumble-in .8s}[data-t8n^=rumble].transition-out{display:inline-block !important;animation:rumble-in .8s reverse}[data-t8n^=pulse].transition-in{animation:pulse .8s;display:inline-block !important}[data-t8n^=pulse].transition-out{animation:pulse .8s reverse;display:inline-block !important}[data-t8n^=zoom].transition-in{animation:zoom-in .8s;display:inline-block !important}[data-t8n^=zoom].transition-out{animation:zoom-in .8s reverse;display:inline-block !important}[data-t8n^=blur].transition-in{animation:blur .8s;display:inline-block !important}[data-t8n^=blur].transition-out{animation:blur .8s reverse;display:inline-block !important}[data-t8n^=slideleft].transition-in{animation:slide-left .8s;display:inline-block !important}[data-t8n^=slideleft].transition-out{animation:slide-right .8s reverse;display:inline-block !important}[data-t8n^=slideright].transition-in{animation:slide-right .8s;display:inline-block !important}[data-t8n^=slideright].transition-out{animation:slide-left .8s reverse;display:inline-block !important}[data-t8n^=slideup].transition-in{animation:slide-up .8s;display:inline-block !important}[data-t8n^=slideup].transition-out{animation:slide-down .8s reverse;display:inline-block !important}[data-t8n^=slidedown].transition-in{animation:slide-down .8s;display:inline-block !important}[data-t8n^=slidedown].transition-out{animation:slide-up .8s reverse;display:inline-block !important}[data-t8n^=fadeleft].transition-in{animation:fade-left .8s;display:inline-block !important}[data-t8n^=fadeleft].transition-out{animation:fade-right .8s reverse;display:inline-block !important}[data-t8n^=faderight].transition-in{animation:fade-right .8s;display:inline-block !important}[data-t8n^=faderight].transition-out{animation:fade-left .8s reverse;display:inline-block !important}[data-t8n^=fadeup].transition-in{animation:fade-up .8s;display:inline-block !important}[data-t8n^=fadeup].transition-out{animation:fade-down .8s reverse;display:inline-block !important}[data-t8n^=fadedown].transition-in{animation:fade-down .8s;display:inline-block !important}[data-t8n^=fadedown].transition-out{animation:fade-up .8s reverse;display:inline-block !important}[data-t8n^=flicker].transition-in{animation:flicker .8s}[data-t8n^=flicker].transition-out{animation:flicker .8s reverse}
 </style>
 </head>
 <body>
-<tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play Pifuriki (2026).</tw-noscript></noscript></tw-story>
-<tw-storydata name="Pifuriki (2026)" startnode="101" creator="Twine" creator-version="2.12.0" format="Harlowe" format-version="3.3.9" ifid="8366E469-ECF7-4D21-AF79-221F2497D51B" options="" tags="" zoom="0.6" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">
-</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="начало-главы" color="red"></tw-tag><tw-tag name="выбор-пути" color="purple"></tw-tag><tw-tag name="уровень-доверия" color="yellow"></tw-tag><tw-passagedata pid="1" name="Войти в мир" tags="" position="350,650" size="100,100">{
+<tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play Pifuriki (2026) 1.</tw-noscript></noscript></tw-story>
+<tw-storydata name="Pifuriki (2026) 1" startnode="101" creator="Twine" creator-version="2.12.0" format="Harlowe" format-version="3.3.9" ifid="0503ac42-7543-4949-815a-9db3e9e1108e" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">/* =========================================================
+   ШАГ 1: БАЗОВАЯ МОБИЛЬНАЯ АДАПТАЦИЯ (ПОРТРЕТ + ЛАНДШАФТ)
+   Проект: Pifuriki (2026) | Harlowe 3.3.9
+   ========================================================= */
+
+/* 1. Защита от случайного горизонтального сдвига всей страницы */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 2. Комфортные отступы поля истории Harlowe на экранах телефонов */
+@media (max-width: 768px) {
+  tw-story {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+    box-sizing: border-box;
+  }
+
+  tw-passage {
+    max-width: 100% !important;
+    box-sizing: border-box;
+    font-size: clamp(15px, 4.1vw, 18px);
+    line-height: 1.5;
+  }
+
+  /* Изображения и медиа не вылезают за ширину экрана */
+  tw-passage img,
+  tw-passage svg,
+  tw-passage video,
+  tw-passage iframe {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Длинные строки, ссылки и псевдографика не ломают ширину контейнера */
+  tw-passage pre,
+  tw-passage code {
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* Удобная зона нажатия для ссылок Harlowe на тач-экранах */
+  tw-passage tw-link {
+    display: inline-block;
+    padding-top: 2px;
+    padding-bottom: 2px;
+  }
+}
+
+/* 3. Очень узкие экраны (например, компактные смартфоны до 380px) */
+@media (max-width: 380px) {
+  tw-story {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  tw-passage {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+}
+
+/* 4. Альбомная (горизонтальная) ориентация на смартфонах:
+      когда экран широкий, но по высоте мало места */
+@media (orientation: landscape) and (max-height: 500px) {
+  tw-story {
+    padding-top: 10px !important;
+    padding-bottom: 16px !important;
+    padding-left: max(16px, env(safe-area-inset-left)) !important;
+    padding-right: max(16px, env(safe-area-inset-right)) !important;
+  }
+
+  tw-passage {
+    font-size: 15px;
+    line-height: 1.42;
+  }
+}
+
+/* =========================================================
+   ШАГ 2: МОБИЛЬНАЯ АДАПТАЦИЯ ОКОН ЧАТОВ (.icq-chat-window)
+   ========================================================= */
+
+@media (max-width: 768px) {
+  /* Внешняя рамка окна чата */
+  .icq-chat-window {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 12px auto !important;
+    padding: 12px !important;
+    box-sizing: border-box;
+  }
+
+  /* Шапка чата с именем собеседника и статусом */
+  .icq-chat-window .chat-header {
+    font-size: 16px;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    word-break: break-word;
+  }
+
+  /* Область прокрутки сообщений:
+     ограничиваем по высоте экрана, чтобы кнопки выбора оставались видимыми */
+  .icq-chat-window .message-container {
+    height: auto !important;
+    min-height: 220px;
+    max-height: 55vh;
+    padding: 8px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Пузыри сообщений: даём больше ширины на узком экране (70% -> 86%) */
+  .icq-chat-window .message {
+    max-width: 86%;
+    padding: 8px 12px;
+    margin: 6px 0;
+    font-size: 15px;
+    line-height: 1.42;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  /* Контейнер кнопок ответа внизу чата */
+  .icq-chat-window .choice-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  /* Сами кнопки ответа: удобная высота для пальца и перенос длинного текста */
+  .icq-chat-window .icq-choice-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 42px;
+    padding: 9px 14px;
+    font-size: 14.5px;
+    line-height: 1.3;
+    white-space: normal;
+    box-sizing: border-box;
+    flex: 1 1 auto;
+    max-width: 100%;
+  }
+
+  /* Убираем лишнее подчеркивание/сдвиги у вложенных ссылок Harlowe внутри кнопки */
+  .icq-chat-window .icq-choice-btn tw-link {
+    display: inline;
+    padding: 0;
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+/* Узкие смартфоны (до 380px): кнопки встают одна под другой на всю ширину */
+@media (max-width: 380px) {
+  .icq-chat-window {
+    padding: 9px !important;
+  }
+
+  .icq-chat-window .message {
+    max-width: 90%;
+    font-size: 14.5px;
+  }
+
+  .icq-chat-window .icq-choice-btn {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+}
+
+/* Альбомная (горизонтальная) ориентация на смартфонах:
+   уменьшаем высоту окна сообщений, чтобы и переписка, и кнопки помещались без прокрутки всей страницы */
+@media (orientation: landscape) and (max-height: 500px) {
+  .icq-chat-window {
+    margin: 6px auto !important;
+    padding: 8px 12px !important;
+  }
+
+  .icq-chat-window .chat-header {
+    padding: 5px 10px;
+    margin-bottom: 6px;
+    font-size: 15px;
+  }
+
+  .icq-chat-window .message-container {
+    min-height: 130px;
+    max-height: 42vh;
+    padding: 6px 8px;
+    margin-bottom: 8px;
+  }
+
+  .icq-chat-window .icq-choice-btn {
+    min-height: 36px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+   ШАГ 3: АДАПТАЦИЯ СПЕЦ-ЭКРАНОВ (.phone-screen и .search-page)
+   ========================================================= */
+
+@media (max-width: 768px) {
+  /* 1. Экран телефона в сторис ("Посмотреть сторис") */
+  .phone-screen {
+    width: 100% !important;
+    max-width: 360px !important;
+    height: auto !important;
+    min-height: 440px;
+    max-height: 78vh;
+    margin: 12px auto;
+    padding: 20px 16px;
+    border-width: 7px;
+    border-radius: 24px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .phone-screen h3 {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+
+  .phone-screen p {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  /* 2. Поисковик ("ПИФУРИКУГЛ") */
+  .search-page {
+    max-width: 100%;
+    padding: 8px 4px;
+    box-sizing: border-box;
+  }
+
+  .search-page h1 {
+    font-size: clamp(24px, 7vw, 36px);
+    line-height: 1.2;
+    margin-bottom: 14px;
+    word-break: break-word;
+  }
+
+  .search-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .search-input {
+    flex: 1 1 200px;
+    min-width: 0;
+    width: auto;
+    max-width: 100%;
+    min-height: 42px;
+    font-size: 15px;
+    box-sizing: border-box;
+  }
+
+  .search-button {
+    min-height: 42px;
+    padding: 8px 16px;
+    font-size: 15px;
+    white-space: nowrap;
+    box-sizing: border-box;
+  }
+
+  /* Результаты поиска и карточки/списки внутри поисковика */
+  .search-results,
+  .search-result {
+    max-width: 100%;
+    box-sizing: border-box;
+    word-wrap: break-word;
+  }
+}
+
+/* Очень узкие экраны (до 380px): кнопка поиска встаёт под поле ввода */
+@media (max-width: 380px) {
+  .phone-screen {
+    padding: 16px 12px;
+    border-width: 6px;
+    border-radius: 20px;
+  }
+
+  .search-input {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+}
+
+/* Альбомная ориентация на смартфонах: сторис не вылезают по высоте */
+@media (orientation: landscape) and (max-height: 500px) {
+  .phone-screen {
+    max-width: 440px !important;
+    min-height: 220px;
+    max-height: 76vh;
+    padding: 14px 16px;
+    margin: 6px auto;
+    border-width: 5px;
+    border-radius: 18px;
+  }
+}
+
+/* =========================================================
+   ШАГ 4: АДАПТАЦИЯ ASCII И БРАЙЛЬ-АРТА (.art-block)
+   ========================================================= */
+
+.art-block {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  line-height: 1.15;
+  white-space: pre;
+  color: inherit;
+  opacity: 1;
+  visibility: visible;
+  background: transparent;
+}
+
+@media (max-width: 768px) {
+  .art-block {
+    font-size: clamp(8px, 2.3vw, 13px);
+    padding: 6px 4px;
+  }
+}
+
+@media (max-width: 380px) {
+  .art-block {
+    font-size: clamp(7px, 2.1vw, 11px);
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .art-block {
+    font-size: clamp(8px, 1.8vw, 12px);
+    max-height: 45vh;
+    overflow-y: auto;
+  }
+}
+
+/* =========================================================
+   ЕДИНОЕ ПРАВИЛО ДЛЯ .art-block ВНУТРИ ЧАТОВ (.message-line)
+   ========================================================= */
+
+@media (max-width: 768px) {
+  .message-line:has(.art-block) {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 4px 8px;
+  }
+
+  .message-line:has(.art-block) .nick-admin,
+  .message-line:has(.art-block) .nick-user,
+  .message-line:has(.art-block) .nick-gamer {
+    order: 1;
+    flex: 1 1 auto;
+  }
+
+  .message-line:has(.art-block) .text {
+    order: 2;
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .message-line .art-block {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    background: transparent;
+    padding: 4px 0;
+    margin-top: 4px;
+    font-family: "DejaVu Sans Mono", "Noto Sans Mono", "Segoe UI Symbol", monospace;
+    font-size: 11px;
+    line-height: 1.15;
+    letter-spacing: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .message-line:has(.art-block) .timestamp {
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    text-align: right;
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 380px) {
+  .message-line .art-block {
+    font-size: 9.5px;
+    line-height: 1.15;
+  }
+}
+
+/* =========================================================
+   ПЛОТНОСТЬ СООБЩЕНИЙ В ЧАТАХ (КАК В РЕАЛЬНОМ МЕССЕНДЖЕРЕ)
+   ========================================================= */
+
+.icq-chat-window .message-line {
+  margin-bottom: 6px;
+  min-height: 0;
+  gap: 2px;
+  line-height: 1.25;
+}
+
+.icq-chat-window .message-line:last-child {
+  margin-bottom: 0;
+}
+
+.icq-chat-window .message-line .timestamp {
+  margin-top: 1px;
+  font-size: 0.75em;
+}
+
+.icq-chat-window .nick-admin,
+.icq-chat-window .nick-user,
+.icq-chat-window .nick-gamer {
+  margin-bottom: 1px;
+}
+
+.icq-chat-window .message {
+  margin: 3px 0;
+  padding: 7px 11px;
+}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="начало-главы" color="red"></tw-tag><tw-tag name="выбор-пути" color="purple"></tw-tag><tw-tag name="уровень-доверия" color="yellow"></tw-tag><tw-passagedata pid="1" name="Войти в мир" tags="" position="350,650" size="100,100">{
 &lt;style&gt;
 
     .icq-chat-window {
@@ -285,7 +733,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line admin&quot;&gt;
         &lt;span class=&quot;nick-admin&quot;&gt;Рохо:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Отлично, шикарно, потому что в чате сегодня (как и всегда) ваш обожаемый Рохо, которого, я уверен, все сонные пифурики с нетерпением хотят слышать каждый день!&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Отлично, шикарно, потому что в чате сегодня (как и всегда) ваш обожаемый Рохо, которого, я уверен, все сонные пифурики, с нетерпением хотят слышать каждый день!&lt;/span&gt;
           &lt;span class=&quot;timestamp&quot;&gt;[10:04]&lt;/span&gt;
       &lt;/div&gt;
        &lt;div class=&quot;message-line admin&quot;&gt;
@@ -465,10 +913,25 @@
   
 &lt;!-- блок с кнопками выбора --&gt;
 &lt;div class=&quot;choice-buttons&quot;&gt;
-  &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Подвохи сегодня]]&lt;/span&gt;
-    {(if: $trouble is true)[&lt;span class=&quot;tooltip-box&quot;&gt;(text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^⇐ там всё то же самое^^]]&lt;/span&gt;]}
-  &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Свежие сплетни]]&lt;/span&gt;
-    {(if: $gossip is true)[&lt;span class=&quot;tooltip-box&quot;&gt;(text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^⇐ там уже всё тыкали^^]]&lt;/span&gt;]}
+
+  &lt;span style=&quot;position: relative; display: inline-block;&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Подвохи сегодня]]&lt;/span&gt;
+    {(if: $trouble is true)[
+      &lt;span class=&quot;tooltip-box&quot; style=&quot;position: absolute; bottom: calc(100% + 5px); left: 50%; transform: translateX(-50%) rotate(-8deg); white-space: nowrap; z-index: 10;&quot;&gt;
+        (text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^тут всё то же самое^^]]
+      &lt;/span&gt;
+    ]}
+  &lt;/span&gt;
+
+  &lt;span style=&quot;position: relative; display: inline-block;&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Свежие сплетни]]&lt;/span&gt;
+    {(if: $gossip is true)[
+      &lt;span class=&quot;tooltip-box&quot; style=&quot;position: absolute; bottom: calc(100% + 5px); left: 50%; transform: translateX(-50%) rotate(-8deg); white-space: nowrap; z-index: 10;&quot;&gt;
+        (text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^тут уже всё тыкали^^]]
+      &lt;/span&gt;
+    ]}
+  &lt;/span&gt;
+
 &lt;/div&gt;
 
   &lt;/div&gt;
@@ -641,10 +1104,25 @@
   
 &lt;!-- Блок с кнопками выбора --&gt;
 &lt;div class=&quot;choice-buttons&quot;&gt;
-  &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Хорошие новости]]&lt;/span&gt;
-    {(if: $good is true)[&lt;span class=&quot;tooltip-box&quot;&gt;(text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^⇐ там уже всё узнали^^]]&lt;/span&gt;]}
-  &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Свежие сплетни]]&lt;/span&gt;
-    {(if: $gossip is true)[&lt;span class=&quot;tooltip-box&quot;&gt;(text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^⇐ там уже всё тыкали^^]]&lt;/span&gt;]}
+
+  &lt;span style=&quot;position: relative; display: inline-block;&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Хорошие новости]]&lt;/span&gt;
+    {(if: $good is true)[
+      &lt;span class=&quot;tooltip-box&quot; style=&quot;position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%) rotate(-8deg); white-space: nowrap; z-index: 10;&quot;&gt;
+        (text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^тут уже всё узнали^^]]
+      &lt;/span&gt;
+    ]}
+  &lt;/span&gt;
+
+  &lt;span style=&quot;position: relative; display: inline-block;&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Свежие сплетни]]&lt;/span&gt;
+    {(if: $gossip is true)[
+      &lt;span class=&quot;tooltip-box&quot; style=&quot;position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%) rotate(-8deg); white-space: nowrap; z-index: 10;&quot;&gt;
+        (text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^тут уже всё тыкали^^]]
+      &lt;/span&gt;
+    ]}
+  &lt;/span&gt;
+
 &lt;/div&gt;
 
   &lt;/div&gt;
@@ -780,7 +1258,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line admin&quot;&gt;
         &lt;span class=&quot;nick-admin&quot;&gt;Рохо:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Крысиный у нас коллективчик, Селёдка, что поделаешь))) Помните видео с парочкой на хоккее? Они сначала обжимались, а когда камера на них навелась, спрятали свои морды?&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Крысиный у нас коллективчик, Селёдка, что поделаешь))) Помните видео с парочкой на хоккее? Они сначала обжимались, а когда камера на них навела, спрятали свои морды?&lt;/span&gt;
           &lt;span class=&quot;timestamp&quot;&gt;[10:12]&lt;/span&gt;
       &lt;/div&gt;
          &lt;div class=&quot;message-line user&quot;&gt;
@@ -795,7 +1273,7 @@
         &lt;/div&gt;
        &lt;div class=&quot;message-line admin&quot;&gt;
         &lt;span class=&quot;nick-admin&quot;&gt;Рохо:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Короче, всем своим уже известно, теперь ваша очередь. Эта милашка — преподша из нашего с Фифе универа и... явно не её муж. Поэтому ловите предсказание: если вы идете сегодня на выпускной (как и я), вам точно будет любопытно. Сможете потестить свою совесть. Хе-хе. Поддéржите ее или будете осуждать?&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Короче, всем своим уже известно, теперь ваша очередь. Это милашка — преподша из нашего с Фифе универа и... явно не её муж. Поэтому ловите предсказание: если вы идете сегодня на выпускной (как и я), вам точно будет любопытно. Сможете потестить свою совесть. Хе-хе. Поддéржите ее или будете осуждать?&lt;/span&gt;
           &lt;span class=&quot;timestamp&quot;&gt;[10:14]&lt;/span&gt;
       &lt;/div&gt;
       &lt;div class=&quot;message-line user&quot;&gt;
@@ -822,10 +1300,25 @@
   
 &lt;!-- блок с кнопками выбора --&gt;
 &lt;div class=&quot;choice-buttons&quot;&gt;
-  &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Подвохи сегодня]]&lt;/span&gt;
-    {(if: $trouble is true)[&lt;span class=&quot;tooltip-box&quot;&gt;(text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^⇐ там всё то же самое^^]]&lt;/span&gt;]}
-  &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Хорошие новости]]&lt;/span&gt;
-    {(if: $good is true)[&lt;span class=&quot;tooltip-box&quot;&gt;(text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^⇐ там уже всё узнали^^]]&lt;/span&gt;]}
+
+  &lt;span style=&quot;position: relative; display: inline-block;&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Подвохи сегодня]]&lt;/span&gt;
+    {(if: $trouble is true)[
+      &lt;span class=&quot;tooltip-box&quot; style=&quot;position: absolute; bottom: calc(100% + 5px); left: 50%; transform: translateX(-50%) rotate(-8deg); white-space: nowrap; z-index: 10;&quot;&gt;
+        (text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^тут всё то же самое^^]]
+      &lt;/span&gt;
+    ]}
+  &lt;/span&gt;
+
+  &lt;span style=&quot;position: relative; display: inline-block;&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Хорошие новости]]&lt;/span&gt;
+    {(if: $good is true)[
+      &lt;span class=&quot;tooltip-box&quot; style=&quot;position: absolute; bottom: calc(100% + 5px); left: 50%; transform: translateX(-50%) rotate(-8deg); white-space: nowrap; z-index: 10;&quot;&gt;
+        (text-colour:(hsl:210,0.8039,0.5,0.7))[(text-rotate-y:12)+(text-rotate-z:340)[^^тут уже всё узнали^^]]
+      &lt;/span&gt;
+    ]}
+  &lt;/span&gt;
+
 &lt;/div&gt;
 
   &lt;/div&gt;
@@ -967,7 +1460,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line admin&quot;&gt;
         &lt;span class=&quot;nick-admin&quot;&gt;Рохо:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Погодите! Фифе эту ночь не сомкнула глаз!&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Погодите! Фифе это ночью не сомкнула глаз!&lt;/span&gt;
           &lt;span class=&quot;timestamp&quot;&gt;[10:08]&lt;/span&gt;
       &lt;/div&gt;
          &lt;div class=&quot;message-line user&quot;&gt;
@@ -1132,7 +1625,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line admin&quot;&gt;
         &lt;span class=&quot;nick-admin&quot;&gt;Рохо:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Сорри, но дню-то всё равно на вашу готовность. В чате сегодня (как и всегда) ваш обожаемый Рохо, которого, я уверен, все сонные пифурики с нетерпением хотят слышать каждый день!&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Сорри, но дню то всё равно на вашу готовность. В чате сегодня (как и всегда) ваш обожаемый Рохо, которого, я уверен, все сонные пифурики с нетерпением хотят слышать каждый день!&lt;/span&gt;
           &lt;span class=&quot;timestamp&quot;&gt;[10:05]&lt;/span&gt;
       &lt;/div&gt;
        &lt;div class=&quot;message-line admin&quot;&gt;
@@ -1202,7 +1695,7 @@
 [[Ну такой себе выбор...]] 
 
 </tw-passagedata><tw-passagedata pid="12" name="Ну такой себе выбор..." tags="" position="1450,625" size="100,100">
-(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Да, сегодня, как ни крути, вы окажетесь на выпускном пифуриков, который, как запланировано, пройдет в центральном (и единственном) парке.
+(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Да, сегодня, как ни крути, вы окажитесь на выпускном пифуриков, который, как запланировано, пройдет в центральном (и единственном) парке.
 
 Сотрудники, преподаватели и выпускники соберутся в Пифури-парке, устроят творческий фестиваль, куда приглашены все желающие.] 
 
@@ -1844,15 +2337,17 @@
   ✉︎: &lt;span class=&quot;status-online&quot;&gt;Нет новых сообщений&lt;/span&gt;
 &lt;/div&gt;
 
-    &lt;div class=&quot;message-container&quot;&gt;
-        &lt;div class=&quot;message-line admin&quot;&gt;
-        &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;РОХО !!!!!!!!!!!&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
-      &lt;/div&gt;
-        &lt;div class=&quot;message-line gamer&quot;&gt;
-        &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо&#39;&#39;&#39;&#39; (вы):&#39;&#39;&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+   &lt;div class=&quot;message-container&quot;&gt;
+  &lt;div class=&quot;message-line admin&quot;&gt;
+    &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
+    &lt;span class=&quot;text&quot;&gt;РОХО !!!!!!!!!!!&lt;/span&gt;
+    &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;message-line gamer&quot;&gt;
+    &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо (вы):&#39;&#39;&lt;/span&gt;
+    &lt;div class=&quot;text&quot;&gt;
+      &lt;div class=&quot;art-block&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣤⣶⣴⣶⣶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣾⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⡀⢺⣿⣿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -1868,18 +2363,18 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠙⠓⠶⠶⠖⠛⠉⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⢳⣀⣀⡴⠦⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠨⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠤⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
-      &lt;/div&gt;
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠤⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
   &lt;/div&gt;
+&lt;/div&gt;
   
-      &lt;!-- блок с кнопками выбора --&gt;
+     &lt;!-- блок с кнопками выбора --&gt;
     &lt;div class=&quot;choice-buttons&quot;&gt;
       &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Получить ответ Фифе]]&lt;/span&gt;
     &lt;/div&gt;
 
-  &lt;/div&gt;
-}</tw-passagedata><tw-passagedata pid="19" name="Отправить грустинку" tags="" position="2375,700" size="100,100">{
+  &lt;/div&gt;</tw-passagedata><tw-passagedata pid="19" name="Отправить грустинку" tags="" position="2375,700" size="100,100">{
 &lt;style&gt;
 
     .icq-chat-window {
@@ -1989,15 +2484,16 @@
   ✉︎: &lt;span class=&quot;status-online&quot;&gt;Нет новых сообщений&lt;/span&gt;
 &lt;/div&gt;
 
-    &lt;div class=&quot;message-container&quot;&gt;
-        &lt;div class=&quot;message-line admin&quot;&gt;
-        &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;РОХО !!!!!!!!!!!&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
-      &lt;/div&gt;
-        &lt;div class=&quot;message-line gamer&quot;&gt;
-        &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо&#39;&#39;&#39;&#39; (вы):&#39;&#39;&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+&lt;div class=&quot;message-container&quot;&gt;
+  &lt;div class=&quot;message-line admin&quot;&gt;
+    &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
+    &lt;span class=&quot;text&quot;&gt;РОХО !!!!!!!!!!!&lt;/span&gt;
+    &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;message-line gamer&quot;&gt;
+    &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо (вы):&#39;&#39;&lt;/span&gt;
+    &lt;div class=&quot;text&quot;&gt;&lt;div class=&quot;art-block&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⢰⠀⠀⠀⠀⠀⠀⠀⠘⡆⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⡏⣀⠀⠀⠀⠀⠀⠀⠀⠀⣁⢹⣷⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣥⣄⡉⠢⡀⠀⠀⠀⠔⢉⣠⣬⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀
@@ -2008,18 +2504,17 @@
 ⠀⠀⠀⠀⠀⢸⣿⠛⠻⠛⠛⠛⠉⢠⠖⠋⠛⠛⠹⠢⡀⠉⠛⠛⠿⠟⠛⢁⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⣼⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣆⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⢠⣿⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⣿⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠈⣿⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⡿⠀⠀⠀&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
-      &lt;/div&gt;
+⠀⠀⠀⠀⠈⣿⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⡿⠀⠀⠀&lt;/div&gt;&lt;/div&gt;
+    &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
   &lt;/div&gt;
+&lt;/div&gt;
   
       &lt;!-- блок с кнопками выбора --&gt;
     &lt;div class=&quot;choice-buttons&quot;&gt;
       &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Получить ответ Фифе]]&lt;/span&gt;
     &lt;/div&gt;
 
-  &lt;/div&gt;
-}</tw-passagedata><tw-passagedata pid="20" name="Отправить Гарри на метле" tags="" position="2375,825" size="100,100">{
+  &lt;/div&gt;</tw-passagedata><tw-passagedata pid="20" name="Отправить Гарри на метле" tags="" position="2375,825" size="100,100">{
 &lt;style&gt;
 
     .icq-chat-window {
@@ -2124,23 +2619,24 @@
 &lt;/style&gt;
 
   &lt;!-- сам чатик --&gt;
-  &lt;div class=&quot;icq-chat-window&quot;&gt;
-    &lt;div class=&quot;icq-header&quot;&gt;&lt;h2&gt;Босс&lt;/h2&gt;&lt;/div&gt;
+ &lt;div class=&quot;icq-chat-window&quot;&gt;
+  &lt;div class=&quot;icq-header&quot;&gt;&lt;h2&gt;Босс&lt;/h2&gt;&lt;/div&gt;
 
-&lt;div class=&quot;status-bar&quot;&gt;
-  ✉︎: &lt;span class=&quot;status-online&quot;&gt;Нет новых сообщений&lt;/span&gt;
-&lt;/div&gt;
+  &lt;div class=&quot;status-bar&quot;&gt;
+    ✉︎: &lt;span class=&quot;status-online&quot;&gt;Нет новых сообщений&lt;/span&gt;
+  &lt;/div&gt;
 
-    &lt;div class=&quot;message-container&quot;&gt;
-        &lt;div class=&quot;message-line admin&quot;&gt;
-        &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;РОХО !!!!!!!!!!!&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
-      &lt;/div&gt;
-        &lt;div class=&quot;message-line gamer&quot;&gt;
-        &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо&#39;&#39;&#39;&#39; (вы):&#39;&#39;&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-                                           ⠀⣀⣀⣀⣀⣠⣤⠤⠤⣤⣄⡀⠀⠀⠀⠀⠀⠀
+  &lt;div class=&quot;message-container&quot;&gt;
+    &lt;div class=&quot;message-line admin&quot;&gt;
+      &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
+      &lt;span class=&quot;text&quot;&gt;РОХО !!!!!!!!!!!&lt;/span&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;message-line gamer&quot;&gt;
+      &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо (вы):&#39;&#39;&lt;/span&gt;
+      &lt;div class=&quot;text&quot;&gt;&lt;div class=&quot;art-block&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⣀⣀⣀⣀⣠⣤⠤⠤⣤⣄⡀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠖⠋⠉⠀⠈⠉⠁⠀⠀⠀⠀⠀⠉⠳⣄⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢳⡀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡾⠀⢀⠀⠀⣴⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢳⡀⠀
@@ -2154,18 +2650,16 @@
 ⠀⠀⠀⣀⣤⡤⠤⠤⢤⣤⣀⣀⣹⡀⠀⠀⠀⣠⡴⢺⣓⣚⣳⣶⣿⣻⠖⠚⠛⠉⠉⠁⠀⠀
 ⠀⢰⣯⣥⠀⠀⠀⠀⠀⠀⠸⣿⣿⣧⣤⢶⡻⣅⣠⡞⠉⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀
 ⠰⢯⣭⣀⠀⠀⠀⠀⠀⣀⡴⠋⠉⠉⠀⠀⠳⠟⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠛⠲⠶⠤⠶⠖⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
-      &lt;/div&gt;
-  &lt;/div&gt;
-  
-      &lt;!-- блок с кнопками выбора --&gt;
-    &lt;div class=&quot;choice-buttons&quot;&gt;
-      &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Получить ответ Фифе]]&lt;/span&gt;
+⠀⠀⠛⠲⠶⠤⠶⠖⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/div&gt;&lt;/div&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
     &lt;/div&gt;
-
   &lt;/div&gt;
-}⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tw-passagedata><tw-passagedata pid="21" name="Отправить разбитое сердце" tags="" position="2550,575" size="100,100">{
+
+  &lt;!-- блок с кнопками выбора --&gt;
+  &lt;div class=&quot;choice-buttons&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Получить ответ Фифе]]&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="21" name="Отправить разбитое сердце" tags="" position="2550,575" size="100,100">{
 &lt;style&gt;
 
     .icq-chat-window {
@@ -2277,15 +2771,16 @@
   ✉︎: &lt;span class=&quot;status-online&quot;&gt;Нет новых сообщений&lt;/span&gt;
 &lt;/div&gt;
 
-    &lt;div class=&quot;message-container&quot;&gt;
-        &lt;div class=&quot;message-line admin&quot;&gt;
-        &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Я всё видела! Твои эти точки-крючочки ни в какой форме тебя не спасут. Пулей давай&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:49]&lt;/span&gt;
-      &lt;/div&gt;
-        &lt;div class=&quot;message-line gamer&quot;&gt;
-        &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо&#39;&#39;&#39;&#39; (вы):&#39;&#39;&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+ &lt;div class=&quot;message-container&quot;&gt;
+    &lt;div class=&quot;message-line admin&quot;&gt;
+      &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
+      &lt;span class=&quot;text&quot;&gt;Я всё видела! Твои эти точки-крючочки ни в какой форме тебя не спасут. Пулей давай&lt;/span&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:49]&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;message-line gamer&quot;&gt;
+      &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо (вы):&#39;&#39;&lt;/span&gt;
+      &lt;div class=&quot;text&quot;&gt;&lt;div class=&quot;art-block&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣶⣶⣶⣶⣦⣤⡀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⢀⣠⣤⣶⣶⣶⣦⣄⡀⠀⠀⠀⠀⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀⠀⠀
 ⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⡿⠀⢠⣄⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
@@ -2299,25 +2794,22 @@
 ⠀⠀⠀⠀⠀⠀⠀⠈⠙⠿⣿⣿⣿⣿⣿⣿⠃⢀⣼⣿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⢿⣿⣷⡀⢺⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣿⡄⠻⣿⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠀⠙⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:49]&lt;/span&gt;
-      &lt;/div&gt;
-       &lt;div class=&quot;message-line admin&quot;&gt;
-        &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Я уже встретилась с той твоей преподавательницей. Ты прав, она милая, публике понравится. Возьму мадам Розу тебе на замену, как раз самое то на фоне её скандала&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:49]&lt;/span&gt;
-      &lt;/div&gt;
-  &lt;/div&gt;
-  
-      &lt;!-- блок с кнопками выбора --&gt;
-    &lt;div class=&quot;choice-buttons&quot;&gt;
-      &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Отправить просто сердце]]&lt;/span&gt;
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠀⠙⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/div&gt;&lt;/div&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:49]&lt;/span&gt;
     &lt;/div&gt;
 
+    &lt;div class=&quot;message-line admin&quot;&gt;
+      &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
+      &lt;span class=&quot;text&quot;&gt;Я уже встретилась с той твоей преподавательницей. Ты прав, она милая, публике понравится. Возьму мадам Розу тебе на замену, как раз самое то на фоне её скандала&lt;/span&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:49]&lt;/span&gt;
+    &lt;/div&gt;
   &lt;/div&gt;
-}</tw-passagedata><tw-passagedata pid="22" name="Отправить просто сердце" tags="" position="2675,575" size="100,100">{
-&lt;style&gt;
 
+  &lt;!-- блок с кнопками выбора --&gt;
+  &lt;div class=&quot;choice-buttons&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Отправить просто сердце]]&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="22" name="Отправить просто сердце" tags="" position="2675,575" size="100,100">&lt;style&gt;
     .icq-chat-window {
       background-color: #D2CDDF;
       color: #262719; 
@@ -2355,28 +2847,24 @@
       margin-bottom: 15px;
       line-height: 1.2;
       position: relative; 
+      display: flex; 
+      flex-direction: column; 
+      justify-content: space-between; 
+      min-height: 40px;
     }
 
-.message-line {
-    display: flex; 
-    flex-direction: column; 
-    justify-content: space-between; 
-    position: relative;
-    min-height: 40px;
-}
-
-.message-line .timestamp {
-    display: block;
-    font-size: 0.8em;
-    color: #5B616C;
-    margin-top: 4px; 
-    text-align: right;
-}
+    .message-line .timestamp {
+      display: block;
+      font-size: 0.8em;
+      color: #5B616C;
+      margin-top: 4px; 
+      text-align: right;
+    }
 
     .nick-admin, .nick-user {
-        display: block;
-        font-weight: bold;
-        margin-bottom: 4px;
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
     }
 
     .nick-admin { color: #6C3F35; } 
@@ -2405,37 +2893,35 @@
       border-radius: 9999px;
       font-family: &#39;Yanone Kaffeesatz&#39;, sans-serif;
       font-weight: 300;
-      
-      /* убралаUPPERCASE */
-      
       letter-spacing: 1px;
       transition: transform 0.2s, box-shadow 0.2s;
     }
 
     .icq-choice-btn:hover {
-        transform: scale(1.05);
-        box-shadow: 0 6px 20px rgba(141, 170, 111, 0.4);
-        opacity: 0.9;
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(141, 170, 111, 0.4);
+      opacity: 0.9;
     }
 &lt;/style&gt;
 
-  &lt;!-- сам чатик --&gt;
-  &lt;div class=&quot;icq-chat-window&quot;&gt;
-    &lt;div class=&quot;icq-header&quot;&gt;&lt;h2&gt;Босс&lt;/h2&gt;&lt;/div&gt;
+&lt;!-- сам чатик --&gt;
+&lt;div class=&quot;icq-chat-window&quot;&gt;
+  &lt;div class=&quot;icq-header&quot;&gt;&lt;h2&gt;Босс&lt;/h2&gt;&lt;/div&gt;
 
-&lt;div class=&quot;status-bar&quot;&gt;
-  ✉︎: &lt;span class=&quot;status-online&quot;&gt;Есть новые сообщения ↓&lt;/span&gt;
-&lt;/div&gt;
+  &lt;div class=&quot;status-bar&quot;&gt;
+    ✉︎: &lt;span class=&quot;status-online&quot;&gt;Есть новые сообщения ↓&lt;/span&gt;
+  &lt;/div&gt;
 
-    &lt;div class=&quot;message-container&quot;&gt;
-       &lt;div class=&quot;message-line admin&quot;&gt;
-        &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Я уже встретилась с той твоей преподавательницей. Ты прав, она милая, публике понравится. Возьму мадам тебе на замену, самое то на фоне её скандала&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:50]&lt;/span&gt;
-           &lt;/div&gt;
-        &lt;div class=&quot;message-line gamer&quot;&gt;
-        &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо&#39;&#39;&#39;&#39; (вы):&#39;&#39;&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+  &lt;div class=&quot;message-container&quot;&gt;
+    &lt;div class=&quot;message-line admin&quot;&gt;
+      &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
+      &lt;span class=&quot;text&quot;&gt;Я уже встретилась с той твоей преподавательницей. Ты прав, она милая, публике понравится. Возьму мадам тебе на замену, самое то на фоне её скандала&lt;/span&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:50]&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;message-line gamer&quot;&gt;
+      &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо (вы):&#39;&#39;&lt;/span&gt;
+      &lt;div class=&quot;text&quot;&gt;&lt;div class=&quot;art-block&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⣀⣤⣤⣤⣤⣤⣤⣄⡀⠀⠀⠀⢀⣠⣤⣤⣶⣶⣦⣤⡀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣤⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⣄⠀⠀⠀⠀
 ⠀⠀⠀⠠⣾⣿⣿⡟⠋⠉⠉⠉⠛⢞⢯⣻⣿⣿⣿⣿⡿⠟⠛⠉⠛⠛⢿⣿⣿⣿⡆⠀⠀⠀
@@ -2451,30 +2937,23 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠘⠊⢙⠛⠻⣟⠷⠄⠀⣰⣿⣿⣿⣟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⣿⣿⠿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠟⠑⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:51]&lt;/span&gt;
-      &lt;/div&gt;
-        &lt;div class=&quot;message-line admin&quot;&gt;
-        &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Рохо, детка, я вижу, что твоя геометка уже 15 минут мигает у входа в парк!&lt;/span&gt;
-          &lt;span class=&quot;timestamp&quot;&gt;[15:52]&lt;/span&gt;
-           &lt;/div&gt;
-  &lt;/div&gt;
-  
-      &lt;!-- блок с кнопками выбора --&gt;
-    &lt;div class=&quot;choice-buttons&quot;&gt;
-      &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Заблокировать мобильник]]&lt;/span&gt;
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/div&gt;&lt;/div&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:51]&lt;/span&gt;
     &lt;/div&gt;
 
+    &lt;div class=&quot;message-line admin&quot;&gt;
+      &lt;span class=&quot;nick-admin&quot;&gt;Фифе:&lt;/span&gt;
+      &lt;span class=&quot;text&quot;&gt;Рохо, детка, я вижу, что твоя геометка уже 15 минут мигает у входа в парк!&lt;/span&gt;
+      &lt;span class=&quot;timestamp&quot;&gt;[15:52]&lt;/span&gt;
+    &lt;/div&gt;
   &lt;/div&gt;
-}
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
-</tw-passagedata><tw-passagedata pid="23" name="Заблокировать мобильник" tags="" position="2800,575" size="100,100">
-(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Пятнадцать минут назад Рохо встретил у входа своих одногруппников. Пифурики стояли, курили и обсуждали планы на будущее. 
+  &lt;!-- блок с кнопками выбора --&gt;
+  &lt;div class=&quot;choice-buttons&quot;&gt;
+    &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Заблокировать мобильник]]&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="23" name="Заблокировать мобильник" tags="" position="2800,575" size="100,100">
+(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Пятнадцать минут назад Рохо встретил у входа своих одногруппников. Пифурики стояли курили и обсуждали планы на будущее. 
 
 Многие надеялись сегодня лично пообщаться с Фифе и посоветоваться, верно ли они выбрали свой путь, стоит ли свернуть куда-то еще, а может вообще съездить летом загород и отдохнуть.]
 
@@ -2484,7 +2963,7 @@
 </tw-passagedata><tw-passagedata pid="24" name="Покурю-ка и послушаю" tags="" position="2950,500" size="100,100">(dialog: &quot;Ай-ай&quot;, &quot;Смотрите, как курение размывает эту реальность! Или не в нем дело?&quot;)
 (text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)+(text-style: &quot;blur&quot;)[//— Я продолжу работу в редакции. Еще годик и меня отправят корреспондентом на юг. Там море, красотки в купальниках, пальмы. Больше не придется дышать этим городом. Фифе говорила, что, если есть возможность путешествовать, ни в коем случае не отказываться. 
 
-— А мне она сказала, что материнство — мое призвание. Поэтому в планах выйти замуж и родить парочку пифурят, а когда время появится, пойду работать в школу, преподавать литературу. Фифе уверена, что они меня с радостью возьмут.
+— А мне она сказала, что материнство  —  мое призвание. Поэтому в планах выйти замуж и родить парочку пифурят, а когда время появится, пойду работать в школу, преподавать литературу. Фифе уверена, что они меня с рабостью возьмут.
 
 — А я вот что-то не знаю, хочу в кино, сценаристом, но у меня ни связей, ни родителей. Как вариант, могу пойти работать в книжный, а может стану арт-терапевтом. 
 
@@ -2492,7 +2971,7 @@
 
 — Психологом, который через искусство людям помогает. Как ты можешь не знать? Рохо, слушай, представишь меня своей начальнице, она же подскажет, как лучше?//]
     
-(text-style: &quot;blur&quot;)[//[[Да не вопрос]]//]</tw-passagedata><tw-passagedata pid="25" name="Послушаю, но курить не буду" tags="" position="2950,625" size="100,100">(dialog: &quot;Смотрю, вы за ЗОЖ&quot;, &quot;Ваш Рохо тоже! Ну, насколько это вообще возможно в несуществующей реальности...&quot;)
+(text-style: &quot;blur&quot;)[//[[Да не вопрос]]//]</tw-passagedata><tw-passagedata pid="25" name="Послушаю, но курить не буду" tags="" position="2950,625" size="100,100">(dialog: &quot;Смотрю вы за ЗОЖ&quot;, &quot;Ваш Рохо тоже! Ну, насколько это вообще возможно в несуществующей реальности...&quot;)
 (text-color: #78725c)+ (font: &#39;Playfair Display&#39;)[//— Я продолжу работу в редакции. Еще годик и меня отправят корреспондентом на юг. Там море, красотки в купальниках, пальмы. Больше не придется дышать этим городом. Фифе говорила, что, если есть возможность путешествовать, ни в коем случае не отказываться.//] 
 (text-color: #575343)+ (font: &#39;Playfair Display&#39;)[//— А мне она сказала, что материнство  —  мое призвание. Поэтому в планах выйти замуж и родить парочку пифурят, а когда время появится, пойду работать в школу, преподавать литературу. Фифе уверена, что они меня с рабостью возьмут.//] 
 (text-color: #36342a)+ (font: &#39;Playfair Display&#39;)[//— А я вот что-то не знаю, хочу в кино, сценаристом, но у меня ни связей, ни родителей. Как вариант, могу пойти работать в книжный, а может стану арт-терапевтом. //] 
@@ -2515,7 +2994,7 @@
 
 — Тебе же не очень по душе просто переписывать красиво её речь и болтать с её аудиторией в чатике. Разве я не прав?
 
-— Да и ты слишком талантлив для такого... 
+— Да и ты слишком талантив для такого... 
 
 — Факт. Тебе бы писать романы на уютной вилле и посещать кинофестивали в смокинге. Чего улыбаешься?
 
@@ -2545,7 +3024,7 @@
 — Тоже мне полиглоты... А мы реально опаздываем, сейчас уже должно начаться.//]
 
 //[[Идём?]]//</tw-passagedata><tw-passagedata pid="30" name="Идём?" tags="выбор-пути" position="3750,550" size="100,100">
-(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Весь путь от входа в парк до сцены Рохо думал о том, что он никогда не думал... о себе иначе, чем как о богемной личности, у которой неплохо подвешен язык. Хотя, может, он и не особо свободомыслящий...
+(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Весь путь от входа в парк до сцены Рохо думал о том, что он никогда не думал... о себе иначе, чем как о богемной личности, у которой неплохо подвешан язык. Хотя может он и не особо свободомыслящий...
 
 Что если, и правда, он просто всегда будет с Фифе, формулировать предсказания, всё больше и больше, прописывать сценарии чужих жизней, в реальности говорить другим, что будет, а чего нет... Без оглядки на совесть. Быть тем, кого уже безоговорочно слушают и даже любят.]
 
@@ -2584,7 +3063,7 @@
 [[Выйти на сцену]]</tw-passagedata><tw-passagedata pid="34" name="Выйти на сцену" tags="" position="4100,575" size="100,100">(dialog: &quot;Лучи солнца прорезают городской смог.
 
 Рохо на сцене. Перед ним ведомая толпа пифуриков, застывшая в ожидании&quot;)
-(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[// — Многие из нас не очень-то хороши в публичной речи. Да и в речи вообще. Если поразмыслить, на публике тоже часть из нас смотрится не лучшим образом. 
+(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[// — Многие их нас не очень-то хороши в публичной речи. Да и в речи вообще. Если поразмыслить, на публике тоже часть из нас смотрится не лучшим образом. 
 
 У нас у всех плохо получается говорить правду, а когда мы говорим ложь, мы начинаем сами рано или поздно запутываться.
 
@@ -2617,7 +3096,7 @@
 Благодарю. //]
 
 [[Передать микрофон и выдержать лютый взгляд Фифе]]</tw-passagedata><tw-passagedata pid="39" name="Передать микрофон и выдержать лютый взгляд Фифе" tags="" position="4725,575" size="100,100">
-(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Рохо импровизировал на сцене. Как обычно. Но после разговора с одногруппниками поток мыслей у него перенаправился в бунтарское русло.  
+(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Рохо импровизировал на сцене. Как обычно. Но после разговора с одногруппниками, поток мыслей у него перенаправился в бунтарское русло.  
 
 Сегодня его явно ждет разбор полетов на работе. 
 
@@ -2665,10 +3144,10 @@
 (text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[^^Или еще ниже, если захотелось вернуться куда-то в начало:^^]
 (text-color: #9CB1EF)+ (font: &#39;Playfair Display&#39;)[^^[[Глава 2. Зуд]]^^]
 (text-color: #9CB1EF)+ (font: &#39;Playfair Display&#39;)[^^[[Глава 1. Сетка]]^^]</tw-passagedata><tw-passagedata pid="45" name="Глава 3. Сомнение" tags="начало-главы" position="5300,325" size="100,100">
-(text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[//— Детка, послушай... Я понимаю, ты устал. Работы было много, а еще твоя учеба. Но подрывать доверие пифуриков к предсказаниям, которые приходят свыше — это не то, чего я от тебя жду.//]
+(text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[//— Детка, послушай... Я понимаю, ты устал. Работы было много, а еще твоя учеба. Но подрывать доверие пифуриков к предсказаниям, которые приходят свыше, это не то, чего я от тебя жду.//]
 
 [[Сказать, что ты это понимаешь]]</tw-passagedata><tw-passagedata pid="46" name="Сказать, что ты это понимаешь" tags="" position="5425,425" size="100,100">
-(text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[//— Давай за этот месяц я тебе выплачу зарплату сейчас. Ты пару недель отдохнешь. Как думаешь? А потом вернешься ко мне с новыми силами, словами и мыслями. Уже на полную ставку. У меня, милый мой, на тебя большие планы. Ты — мой алмаз. Но работы у нас еще много, ты же понимаешь?//]
+(text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[//— Давай за этот месяц я тебе выплачу зарплату сейчас. Ты пару недель отдохнешь. Как думаешь? А потом вернешься ко мне с новыми силами, словами и мыслями. Уже на полную ставку. У меня, милый мой, на тебя большие планы. Ты — мой  алмаз. Но работы у нас еще много, ты же понимаешь?//]
 
 [[Подавить приступ тошноты и кивнуть]]</tw-passagedata><tw-passagedata pid="47" name="Подавить приступ тошноты и кивнуть" tags="" position="5575,450" size="100,100">
 (text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[//— Рада, что за эти пару лет ты научился слушать и не перебивать. Все-таки доход, связи, влияние стоят того, чтобы ты немного умерил свой пыл, хотя бы передо мной, верно?//]
@@ -2687,7 +3166,7 @@
 (text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[Фифе будет верить в вашу преданность до последнего.]
 
 [[Окей]]</tw-passagedata><tw-passagedata pid="51" name="Фыркнуть, сказав: &quot;Так это Капулетти? Я у врага в руках и пойман в сети!&quot;" tags="уровень-доверия" position="5850,500" size="100,100">(set: $trust to it - 1)
-(text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[Фифе будет ждать от вас подвоха на протяжении всей истории.]
+(text-color: #D2CDDF)+ (font: &#39;Playfair Display&#39;)[Фифе будет ждать от вас подвоха на протяжении все истории.]
 
 [[Окей]]
 
@@ -2719,7 +3198,7 @@
 
 Инспектор венской полиции Рихард Мозер и комиссар Рекс пресекли деятельность группы торговцев запрещенными веществами, которые прятали весь товар именно в передвижных холодильниках с мороженым.
 
-Уолтер Уайт и Джесси Пинкман уроки химии прокачивали с 1 по 3 сезон тоже в культовом Breaking Bad Van, передвижной лаборатории внутри автодома Fleetwood Bounder, 1986 года выпуска.]
+Уолтер Уайт и Джесси Пинкман уроки химии прокачивали с 1 по 3 сезон тоже в культовом Breaking Bad Van, передвижной лабооратории внутри автодома Fleetwood Bounder, 1986 года выпуска.]
 
 [[Несомненно]]</tw-passagedata><tw-passagedata pid="55" name="Несомненно" tags="начало-главы" position="6250,400" size="100,100">
 (text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Нажмите ниже, чтобы перейти к следующей главе:]
@@ -2809,7 +3288,7 @@
     &lt;/div&gt;
 &lt;/div&gt;
 }
-(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Нажмите на то, что вы бы ввели в строку поиска?]
+(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Нажмите то, что вы бы ввели в строку поиска?]
 
 [[Фургон-оранжерея]]
 [[У Кики есть зелень]]
@@ -3108,7 +3587,7 @@
             &lt;a href=&quot;#&quot; class=&quot;result-title&quot;&gt;Грузоперевозки Рики Тики Так&lt;/a&gt;
             &lt;p class=&quot;result-snippet&quot;&gt;
                 &lt;!-- краткое содержание --&gt;
-               Вы можете приобрести автомобили с кузовом фургон, у нас есть классические, рефрижераторные, изотермические и цельнометаллические. Хотите узнать больше, звоните 5757843. Звонок в пределах Пифурии бесплатный.
+               Вы можете приобрести автомобили с кузовами фургон, у нас есть классические, рефрижераторные, изометрические и цельнометаллические. Хотите узнать больше, звоните 5757843. Звонок в пределах Пифурии бесплатный.
             &lt;/p&gt;
         &lt;/div&gt;
 
@@ -3218,7 +3697,7 @@
 }
 (text-color: #8EB9B0)+ (font: &#39;Playfair Display&#39;)[Получается, все-таки пойду и...] 
 [[Спрошу в цветочном на углу]] </tw-passagedata><tw-passagedata pid="68" name="Написать в личку" tags="" position="7225,125" size="100,100">
-(text-color: #8EB9B0)+ (font: &#39;Playfair Display&#39;)[Что бы вы там теоретически ни отправили, ваше сообщение отправлено. Но смысл...]
+(text-color: #8EB9B0)+ (font: &#39;Playfair Display&#39;)[Что бы вы там теоретически не отправили, ваше сообщение отправлено. Но смысл...]
 
 [[Ждать ответ]]</tw-passagedata><tw-passagedata pid="69" name="Ждать ответ" tags="" position="7275,275" size="100,100">
 (text-color: #8EB9B0)+ (font: &#39;Playfair Display&#39;)[Что бы вы там теоретически не отправили, прошло уже 10 минут без ответа. Смысл?]
@@ -3256,12 +3735,12 @@
 (text-style:&quot;rumble&quot;)[такие хорошие дороги]]
 
 [[Взять пакетик]]</tw-passagedata><tw-passagedata pid="74" name="Взять пакетик" tags="" position="7950,725" size="100,100">
-(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Ты что-то такой же зеленый, как всё вокруг. Может сделаем остановку?// — Кики начал всерьёз переживать, ведь они были в пути всего лишь пару часов.] 
+(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Ты что-то такой же зеленый, как всё вокруг. Может сделаем остановку?,// — Кики начал всерьёз переживать, ведь они были в пути всего лишь пару часов.] 
 
 //[[— Не, не, норм, едем дальше, как раз досмотрю сериальчик]]
 [[— Да, это отличная идея, а потом я сяду за руль]]//
 </tw-passagedata><tw-passagedata pid="75" name="— Да, это отличная идея, а потом я сяду за руль" tags="" position="8100,800" size="100,100">
-(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Точно! Когда Рохо за рулем, его обычно не укачивает.
+(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Точно! Когда Рохо за рулем, его обычно не укачивает. 
 
 Да и у Кики будет время сделать какой-нибудь //антитошнин// на растительной основе.]
 
@@ -3279,11 +3758,11 @@
 </tw-passagedata><tw-passagedata pid="77" name="Чудесно" tags="" position="8225,925" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Рохо и Кики сделали остановку у придорожного кафе, которое было закрыто, а возможно никогда и не открывалось. 
 
-Дальше их ждет периферия Пифурии. По рассказам Кики: немного выжженной пустоши, много зарослей и лесов, пара крупных питомников растений и сельхозкомплексов, пара степей и сотни микропоселений пифуриков, занятых в сельском хозяйстве и собирательстве. 
+Дальше их ждет периферия Пифурии. По рассказам Кики: немного вызженной пустоши, много зарослей и лесов, пара крупных питомников растений и сельхоз комплексов, пара степей и сотни микро поселений пифуриков, занятых в сельском хозяйстве и собирательстве. 
 
 Рохо никогда не уезжал так далеко. 
 
-//— Будешь воды? Можно вопрос?// — Кики, спокойный как штиль, расслабленный как ветви ивы, улегся на капот и растянулся под лучами солнца, протягивая Рохо большую бутылку воды.]
+//— Будешь воды? Можно вопрос?,// — Кики, спокойный как штиль, расслабленный как ветви ивы, улегся на капот и растянулся под лучами солнца, протягивая Рохо большую бутылку воды.]
 
 [[Кивнуть]]
 [[Кивнуть]]</tw-passagedata><tw-passagedata pid="78" name="Кивнуть" tags="выбор-пути" position="8225,1050" size="100,100">
@@ -3305,7 +3784,7 @@
 
 Я не удержался и через знакомых попал на её живое выступление. 
 
-Ну одно из тех, где она усаживает &quot;жертву&quot; предсказания напротив себя и в глаза говорит правду-матку.//]
+Ну одно их тех, где она усаживает &quot;жертву&quot; предсказания напротив себя и в глаза говорит правду матку.//]
 
 //[[— Шоу было огонь]]
 //
@@ -3314,7 +3793,7 @@
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Как-то увидел объявление в институте, предлагали посоревноваться в том, кто ярче и оригинальнее подготовит рецензию на книгу Фифе. Они хотели, чтобы к ее юбилейной работе было несколько рецензий от представителей разных поколений. //]
 
 [[Продолжить]]</tw-passagedata><tw-passagedata pid="82" name="Продолжить" tags="" position="8100,1300" size="100,100">
-(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Фифе мне всегда нравилась, есть в ней что-то такое боевое. Она как Зена, королева воинов, бесстрашная, прагматичная, верная своему делу, своей миссии.
+(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Фифе мне всегда нравилась, есть в ней что-то такое боевое. Она как Зена, королева войнов, бесстрашная, прагматичная, верная своему делу, своей миссии.
 
 По натуре своей я фаталист, изначально мне было любопытно быть ближе к ней, разобраться, как у нее получается предугадывать. Подсмотреть, а что же ждет меня.//]
 
@@ -3361,7 +3840,7 @@
 [[Услышать ответ Кики]]</tw-passagedata><tw-passagedata pid="88" name="— Шоу было огонь" tags="" position="8350,1300" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Я пару раз вызвался позадавать вопросы из зала. Они её зацепили, и она меня пригласила за сцену. 
 
-Мы разговорились, её позабавил мой,  как она сказала, &quot;креатив на грани&quot;. Сказала, что это именно то, чего ей не хватает, чтобы не просто быть правдивой, но и оказывать влияние.//]
+Мы разговорились, её позабавил мой,  как он сказала, &quot;креатив на грани&quot;. Сказала, что это именно то, чего ей не хватает, чтобы не просто быть правдивой, но и оказывать влияние.//]
 
 //[[— Я согласился]]//</tw-passagedata><tw-passagedata pid="89" name="— Я согласился" tags="" position="8350,1425" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Так и начал работать. 
@@ -3471,7 +3950,7 @@
 Нажмите, чтобы начать] [[Глава 1. Сетка]] 
 
 (text-color: #413e32)+ (font: &#39;Playfair Display&#39;)[^^//-----
-Это некоммерческий проект. Данное произведение является художественным вымыслом. Все персонажи выдуманы. Любые совпадения с реальными людьми и событиями случайны.
+Это некоммерческий проект.  Данное произведение является художественным вымыслом. Все персонажи выдуманы. Любые совпадения с реальными людьми и событиями случайны.
 
 При создании игры в качестве технического ассистента использовался ИИ.//^^]
 </tw-passagedata><tw-passagedata pid="102" name="Получить ответ Фифе" tags="" position="2525,700" size="100,100">{
@@ -3593,7 +4072,7 @@
           &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
       &lt;/div&gt;
         &lt;div class=&quot;message-line gamer&quot;&gt;
-        &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо&#39;&#39;&#39;&#39; (вы):&#39;&#39;&lt;/span&gt;
+        &lt;span class=&quot;nick-gamer&quot;&gt;&#39;&#39;Рохо (вы):&#39;&#39;&lt;/span&gt;
         &lt;span class=&quot;text&quot;&gt;Сообщение удалено пользователем&lt;/span&gt;
           &lt;span class=&quot;timestamp&quot;&gt;[15:48]&lt;/span&gt;
       &lt;/div&gt;
@@ -3641,7 +4120,7 @@
 //— Хей! Рад, что нашел меня, я — Кики. Хотел сказать, мне понравилась твоя речь. Как эти цветы, оказывает влияние на мозг и центральную нервную систему. А еще, ты знал, что лаванда во времена викторианского влияния была символом недоверия на языке цветов. Любопытно... Могу обращаться к тебе «Рохо», да? //]
 
 [[Пожать лапу в знак приветствия]]</tw-passagedata><tw-passagedata pid="106" name="Пожать лапу в знак приветствия" tags="" position="7225,850" size="100,100">
-(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Кики пригласил Рохо в фругон на чай, который вырастил, собрал, подсушил, скрутил и ферментировал сам. 
+(text-color: #B9B08E)+ (font: &#39;Playfair Display&#39;)[Кики пригласил Рохо в фургон на чай, который вырастил, собрал, подсушил, скрутил и ферментировал сам. 
 
 Рохо рискнул угоститься. Остался жив. Попросил добавки. Потом еще добавки.]
 
@@ -3652,7 +4131,7 @@
 
 //[[— Ла-а-адно, в 9:00 начнем]]//
 [[Подумать, какое нафиг кладбище]]</tw-passagedata><tw-passagedata pid="108" name="— Ла-а-адно, в 9:00 начнем" tags="уровень-доверия" position="9575,1575" size="100,100">(set: $trust to it + 1)
-(dialog: &quot;Фифе не чувствует сомнений Рохо и ни о чём не переживает&quot;, &quot;Славно&quot;)
+(dialog: &quot;Фифе не чувствует сомнений Рохо и не о чем не переживает&quot;, &quot;Славно&quot;)
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Как только Рохо отключился, Кики, уже улегшийся под одеялом на узкой кровати, констатировал: 
 
 //— Касатик — это ирис. Род многолетних корневищных растений семейства Ирисовые, или Касатиковые. Род насчитывает около 800 видов с богатейшим разнообразием форм и оттенков. Касатик разноцветный обладает желчегонным, слабительным, мочегонным, отхаркивающим, противовоспалительным и противорвотным эффектом. 
@@ -3664,7 +4143,7 @@
 //[[— Мда, мне было необходимо это знать]]//</tw-passagedata><tw-passagedata pid="109" name="— Мда, мне было необходимо это знать" tags="" position="9700,1700" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Утром Рохо проснулся от шума работающего телевизора. 
 
-Открыв один глаз, Рохо увидел на экране пожилого пифурика с большими усами: «Сегодня в деловом центре ожидается пик электромагнитных бурь, на периферии пока всё спокойно. Напоминаю, что в 9:00 на нашем канале будет трансляция с аккаунта Фифе. Повтор прямого эфира будет в 13:00 и в 18:00, по центральному времени». 
+Открыв один глаз, Рохо увидел на экране пожилого пифурика с большими усами: «Сегодня в деловом центре ожидается пик электромагнитных бурь, на периферии пока всё спокойно. Напоминаю, что в 9:00 на нашем канале будет транляция с аккаунта Фифе. Повтор прямого эфира будет в 13:00 и в 18:00, по центральному времени». 
 
 Рядом Рохо услышал громкий хруст. Кики сидел на полу перед телевизором, закинув ноги на кровать, и с аппетитом жевал чипсы из огромного пакета. Рядом с ним сидела его сестра. 
 
@@ -3678,9 +4157,9 @@
 Кристина, скрестив задние лапы по-турецки, сидела на полу среди горшков с суккулентами. Она держала планшет и бодрым, даже воодушевленным, голосом зачитывала вслух переписки из рабочего чатика годичной давности.]
 
 [[Послушать]]</tw-passagedata><tw-passagedata pid="111" name="Послушать" tags="" position="9975,1500" size="100,100">
-(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Так, вот тут я пишу: «Фифе, повторы эфиров старого музыкального канала работают как надо: вызывают идеализацию былого и закрывают глаза на текущие проблемы в индустрии. Будем усиливать или купировать?». Ответ Фифе: «Пусть закупят больше носовых платков, цветочек мой. Ностальгия привязывает к местам и словам, затемняет возможность видеть иной путь. Это нам на руку».//
+(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Так, вот тут я пишу: «Фифе, повторы эфиров старого музыкального канала работают как надо: вызывают идеализацию былого и закрывают глаза на текущие проблемы в индустрии. Будем усиливать или купировать?». Ответ Фифе: «Пусть закупят больше носовых платков, цветочек мой. Ностальгия привязвает к местам и словам, затемняет возможность видеть иной путь. Это нам на руку».//
 
-//— А вот! Классика! «Обнаружен пифурик, который три дня подряд не смотрел утренний эфир. Уровень лояльности падает. Проследи его ежедневные действия в сети и подбери ему для повторного показа парочку из наших коллабораций с теми, кто ему симпатичен».//
+//— А вот! Классика! «Обнаружен пифурик, который три дня подряд не смотрел утренний эфир. Уровень лояльности падает. Проследи его ежедневные действия в сети и подбери ему для повторяющего показа парочку из наших коллабораций с теми, кто ему симпатичен».//
 
 Кики, не отрывая взгляда от дороги, хмыкнул:
 
@@ -3694,7 +4173,7 @@
 [[Попросить описать происходящее]]
 
 
-</tw-passagedata><tw-passagedata pid="112" name="Посмотреть видео" tags="" position="10125,1525" size="100,100">(dialog: &quot;Ой-ой, ну, мы же в дороге, Рохо укачает после 30 секунд просмотра видео, даже несмотря на выпитое средство от тошнотиков&quot;, &quot;Вот блин&quot;)
+</tw-passagedata><tw-passagedata pid="112" name="Посмотреть видео" tags="" position="10125,1525" size="100,100">(dialog: &quot;Ой-ой, ну, мы же в дороге, Рохо укачает после 30 секунд просмотра видео, даже не смотря на выпитое средство от тошнотиков&quot;, &quot;Вот блин&quot;)
 
 [[Попросить описать происходящее]]</tw-passagedata><tw-passagedata pid="113" name="Попросить описать происходящее" tags="" position="10175,1300" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Кхе-кхе. Ну, слушай, буду описывать!
@@ -3858,6 +4337,7 @@
    &lt;/div&gt;
 
   &lt;/div&gt;
+  &lt;/div&gt;
 }
 
 </tw-passagedata><tw-passagedata pid="117" name="Обновить" tags="" position="10675,1625" size="100,100">{
@@ -3982,6 +4462,7 @@
       &lt;span class=&quot;icq-choice-btn&quot;&gt;[[Обновить]]&lt;/span&gt;
    &lt;/div&gt;
 
+  &lt;/div&gt;
   &lt;/div&gt;
 }
 
@@ -4240,11 +4721,11 @@
 Сквозь грязные, местами треснувшие, стекла были видны непривычные для Пифурии растения, которым дали вволю побороться за свое существование с себе подобными. Проигравшие гнили под кронами выигравших. Кики и Кристина уверенно прошли внутрь и зашагали перед Рохо по узкой дорожке.]
 
 [[Сказать, что здесь связи нет]]</tw-passagedata><tw-passagedata pid="121" name="Сказать, что здесь связи нет" tags="" position="11125,1575" size="100,100">
-(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Уоу! Ты чего, так не бывает! — //крикнула, идущая впереди всех Кристина,// — Мы ж не под толщей океана. //
+(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Уоу! Ты чего, так не бывает!, — //крикнула, идущая впереди всех Кристина,// — Мы ж не под толщей океана. //
 
-//— Может они ослабляют сигнал?// — Кики махнул лапой, указывая на заросли, //— Это вполне реально. Растения на 70-90% состоят из воды. Электромагнитные волны плохо проходят через влажную среду: вода поглощает сигнал и рассеивает его. Чем гуще крона, толще ствол и выше влажность листьев, тем сильнее «глушится» связь. Хотя Кристина говорила, что современные разработки учли все существующие возможные помехи и преодолели их.//
+//— Может они ослабляют сигнал?,// — Кики махнул лапой, указывая на заросли, //— Это вполне реально. Растения на 70-90% состоят из воды. Электромагнитные волны плохо проходят через влажную среду: вода поглощает сигнал и рассеивает его. Чем гуще крона, толще ствол и выше влажность листьев, тем сильнее «глушится» связь. Хотя Кристина говорила, что современные разработки учли все существующие возможные помехи и преодолели их.//
 
-//— То есть нас сейчас не видно, не слышно и с нами нельзя связаться?! —// Крикри подпрыгнула, хлопнув лапой о лапу,// — Не верится! Кайф!//]
+//— То есть нас сейчас не видно, не слышно и с нами нельзя связаться?!, —// Крикри подпрыгнула, хлопнув лапой о лапу,// — Не верится! Кайф!//]
 
 //[[— Кайф... ]]//</tw-passagedata><tw-passagedata pid="122" name="— Кайф... " tags="выбор-пути" position="11200,1700" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Рохо сел на покосившуюся скамейку под одним из деревьев. Положил на нее мобильный и аккуратно отодвинул его от себя, раскручивая в своей голове вереницу мыслей.
@@ -4289,7 +4770,7 @@
 
 Хочу выйти в прямой эфир. Рассказать всем!//]
 
-[[C улыбкой посмотреть на друзей]]</tw-passagedata><tw-passagedata pid="126" name="Выдержать взгляд Кики и Крикри" tags="" position="11575,1450" size="100,100">
+[[С улыбкой посмотреть на друзей]]</tw-passagedata><tw-passagedata pid="126" name="Выдержать взгляд Кики и Крикри" tags="" position="11575,1450" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Связь либо есть, либо её нет. Как ты себе представляешь «выйду в эфир»? //— со скепсисом проговорила Кристина, скрестив лапы на груди, //— Они тебя прикроют тут же! Это же не просто кнопка «вкл / выкл». Система сложная. Как и кусты эти все. Они отследят источник помех,  тебя просто выкинут из сети. Или чего хуже.//
 
 Кики, который до этого молча ковырял носком ботинка влажную землю, поднял взгляд.
@@ -4353,7 +4834,7 @@
 
 Он делает глубокий вдох и нажимает кнопку «Присоединиться к встрече».]
 
-[[Присоединиться]]</tw-passagedata><tw-passagedata pid="133" name="C улыбкой посмотреть на друзей" tags="" position="11575,1750" size="100,100">
+[[Присоединиться]]</tw-passagedata><tw-passagedata pid="133" name="С улыбкой посмотреть на друзей" tags="" position="11575,1750" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Связь либо есть, либо её нет. Как ты себе представляешь «выйду в эфир»?// — мягко, но с дрожью в голосе  проговорила Кристина, она дернула ушами, //— Они тебя прикроют! Это же не просто кнопка «вкл / выкл». Система сложная. Они отследят источник помех. Тебя просто выкинут из сети...//
 
 Кики, который до этого слушал речь Рохо с открытым ртом, вдруг оживился. Его глаза загорелись идеей.
@@ -4386,7 +4867,7 @@
 
 </tw-passagedata><tw-passagedata pid="136" name="Объясниться" tags="уровень-доверия" position="9775,1950" size="100,100">(set: $trust to it - 1)
 (dialog: &quot;Фифе не нравится, что Рохо отлынивает от работы&quot;, &quot;Да ну её&quot;)
-(text-color: #9A8FB7)+ (font: &#39;Playfair Display&#39;)[//— Послушай... давай начистоту,// — сказал он, и сам удивился своей смелости. //— Роза сейчас справится лучше меня. Она, вообще-то, преподаватель поэтики. Она живёт этим. Каждое её слово — это искусство. А я... я просто всех утомлю своей философией, еще и на тему вращения планет. Ты же сама раскритиковала мою последнюю речь.//
+(text-color: #9A8FB7)+ (font: &#39;Playfair Display&#39;)[//— Послушай... давай начистоту,// — сказал он, и сам удивился своей смелости. //— Роза сейчас справится лучше меня. Она, вообще-то, преподаватель поэтики. Она живёт этим. Каждое её слово — это искусство. А я... я просто всех утомлю своей философией, еще и на тему вращения планет. Ты же сама ракритиковала мою последнюю речь.//
 
 //— Ты предлагаешь мне заменить тебя на Розу на постоянно?// — голос Фифе напоминал скрежет, //— Выключай эту творческую личность, бесит... Всё ты можешь. В девять утра, Рохо,// — отрезала Фифе, и в динамике раздались гудки.]
 
@@ -4426,7 +4907,7 @@
 Смотрите сами.//]
 
 [[Показать переписку и видео]]</tw-passagedata><tw-passagedata pid="140" name="Творец" tags="выбор-пути" position="12650,1950" size="100,100">(set: $creator to it + 1)
-(dialog: &quot;Вы попали на путь Творца, поэтому дальше ваш Рохо будет искренен&quot;, &quot;Чудесно&quot;)
+(dialog: &quot;Вы попали на путь Творца, поэтому дальше ваш Рохо будет искреннен&quot;, &quot;Чудесно&quot;)
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Экран телефона погас и включился вновь. Для всех наблюдающих за эфиром утонченная мордашка Розы резко сменилась на улыбчивую морду Рохо, выкинув всю команду Фифе из встречи. 
 
 //— Привет, пифурики. Извините за небольшие технические неполадки, но это единственный способ поговорить с вами один на один. 
@@ -4716,7 +5197,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
          &lt;span class=&quot;nick-user&quot;&gt;Лева1992:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Селедка, а Кефирыч офлайн O.o Но я что подумал, может это просто активность какая-то или акция? привлечь внимание. Предлагаю мой стандартый план: лежать на диване, пока ситуация не изменится&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Селедка, а Кефирыч офлайн O.o Но я что подумал, может это просто активность какая-то или акция? привлечь внимание. Предлагаю мой стандартный план: лежать на диване, пока ситуация не изменится&lt;/span&gt;
         &lt;span class=&quot;timestamp&quot;&gt;[9:06]&lt;/span&gt;
         &lt;/div&gt;
             &lt;div class=&quot;message-line user&quot;&gt;
@@ -4736,7 +5217,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
         &lt;span class=&quot;nick-user&quot;&gt;Mr.Pragmatik:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Его призыв к действию без четкого плана — это гарантированный провал. Какая у него стратегия на случай если Фифе просто отключит нас от всех сервисов. Мы останемся ни с чем без связи без денег и без доставки пиццы. Что же мы будем выбирать, если не из чего будет выбирать?&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Его призыв к действию без четкого плана — это гарантированный провал. Какая у него стратегия на случай если Фифе просто отключит нас от всех сервисов. Мы останемся ни с чем без связи без денег и без доставки пиццы. Что же мы будем выбирать если не из чего будет выбирать?&lt;/span&gt;
         &lt;span class=&quot;timestamp&quot;&gt;[9:07]&lt;/span&gt;
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
@@ -4795,8 +5276,8 @@
                 &lt;span class=&quot;timestamp&quot;&gt;[9:12]&lt;/span&gt;
       &lt;/div&gt;
          &lt;div class=&quot;message-line user&quot;&gt;
-        &lt;span class=&quot;nick-user&quot;&gt;Ромашка:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+  &lt;span class=&quot;nick-user&quot;&gt;Ромашка:&lt;/span&gt;
+  &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣾⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢴⣿⣿⣿⣿⡷⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -4817,12 +5298,12 @@
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⡇⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⠇⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀
  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠀⠀⠀⠀⠀⠀⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀&lt;/span&gt;
-        &lt;span class=&quot;timestamp&quot;&gt;[9:13]]&lt;/span&gt;
-      &lt;/div&gt;
+  &lt;span class=&quot;timestamp&quot;&gt;[9:13]&lt;/span&gt;
+&lt;/div&gt;
       &lt;div class=&quot;message-line user&quot;&gt;
         &lt;span class=&quot;nick-user&quot;&gt;KristallQue@n:&lt;/span&gt;
         &lt;span class=&quot;text&quot;&gt;А я знал, что всё будет так&lt;/span&gt;
-        &lt;span class=&quot;timestamp&quot;&gt;[9:16]&lt;/span&gt;
+        &lt;span class=&quot;timestamp&quot;&gt;[10:16]&lt;/span&gt;
       &lt;/div&gt;
   &lt;/div&gt;
   
@@ -5004,7 +5485,7 @@
       &lt;/div&gt;
       &lt;div class=&quot;message-line admin&quot;&gt;
         &lt;span class=&quot;nick-admin&quot;&gt;Роза:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Привет, чат! Сегодня с вами я, Роза, мы уже успели познакомиться вчера утром. Пока Рохо в отпуске, давайте без паники и флуда. Тема эфира здесь не обсуждается, мы говорим только о прогнозе на день. Официальные комментарии Фифе предоставит во время дневного эфира. Не волнуйтесь!&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Привет, чат! Сегодня с вами я, Роза, мы уже успели познакомиться вчера утром. Пока Рохо в отпуске, давайте без паники и флуда. Тема эфира здесь не осуждается, мы говорим только о прогнозе на день. Официальные комментарии Фифе предоставит во время дневного эфира. Не волнуйтесь!&lt;/span&gt;
           &lt;span class=&quot;timestamp&quot;&gt;[9:10]&lt;/span&gt;
       &lt;/div&gt;
       &lt;div class=&quot;message-line user&quot;&gt;
@@ -5018,8 +5499,8 @@
                 &lt;span class=&quot;timestamp&quot;&gt;[9:12]&lt;/span&gt;
       &lt;/div&gt;
          &lt;div class=&quot;message-line user&quot;&gt;
-        &lt;span class=&quot;nick-user&quot;&gt;Ромашка:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+  &lt;span class=&quot;nick-user&quot;&gt;Ромашка:&lt;/span&gt;
+  &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠶⠶⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -5034,8 +5515,8 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣤⣤⣤⣤⣤⣤⣤⣤⠛⠈⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠒⠒⠒⠒⠒⠒⠒⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀&lt;/span&gt;
-        &lt;span class=&quot;timestamp&quot;&gt;[9:12]&lt;/span&gt;
-      &lt;/div&gt;
+  &lt;span class=&quot;timestamp&quot;&gt;[9:12]&lt;/span&gt;
+&lt;/div&gt;
     &lt;div class=&quot;message-line admin&quot;&gt;
         &lt;span class=&quot;nick-admin&quot;&gt;Роза:&lt;/span&gt;
         &lt;span class=&quot;text&quot;&gt;Ромашка, Вы будете заблокированы.&lt;/span&gt;
@@ -5177,6 +5658,8 @@
         &lt;div class=&quot;message-line user&quot;&gt;
         &lt;span class=&quot;nick-user&quot;&gt;СеледкаБезШубы:&lt;/span&gt;
         &lt;span class=&quot;text&quot;&gt;Хех, Рохо и показал что-то с отпуска. Но его идея скрыться от слежки звучит как сказка... или секта. Слушайте, мы не будем обсуждать, что Фифе ни фига не провидица, да? &lt;/span&gt;
+        &lt;span class=&quot;timestamp&quot;&gt;[9:06]&lt;/span&gt;
+      &lt;/div&gt;
         &lt;div class=&quot;message-line user&quot;&gt;
       &lt;span class=&quot;nick-user&quot;&gt;Блондынка_в_сетке:&lt;/span&gt;
         &lt;span class=&quot;text&quot;&gt;Может это была ИИ генерация &lt;/span&gt;
@@ -5194,7 +5677,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
          &lt;span class=&quot;nick-user&quot;&gt;Лева1992:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;//Мне скрывать нечего//, —  сказал Аноним1. Ну-ну, а мне, вот, не все равно. Не хочу, чтобы меня отслеживали. Я имею право на личную жизнь. Предлагаю мой стандартынй план: лежать на диване, пока ситуация не изменится&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;//Мне скрывать нечего//, —  сказал Аноним1. Ну-ну, а мне, вот, не все равно. Не хочу, чтобы меня отслеживали. Я имею право на личную жизнь. Предлагаю мой стандартный план: лежать на диване, пока ситуация не изменится&lt;/span&gt;
         &lt;span class=&quot;timestamp&quot;&gt;[9:06]&lt;/span&gt;
         &lt;/div&gt;
             &lt;div class=&quot;message-line user&quot;&gt;
@@ -5214,7 +5697,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
         &lt;span class=&quot;nick-user&quot;&gt;Mr.Pragmatik:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Рохо дал инфу для размышления. Каждый сам решает  теперь. Это честно. Но от себя скажу: отсутствие связи означает отсутствие всего к чему мы привыкли. Из плюсов, может, только то, что этой жуткой рекламы не будет.&lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Рохо дал инфу для размышления. Каждый сам решает  теперь. Это честно. Но от себя скажу отсутствие связи означает отсутствие всего к чему мы привыкли. Из плюсов может только что этой жуткой рекламы не будет.&lt;/span&gt;
         &lt;span class=&quot;timestamp&quot;&gt;[9:07]&lt;/span&gt;
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
@@ -5224,7 +5707,7 @@
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
         &lt;span class=&quot;nick-user&quot;&gt;Аноним1:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;Ириска, ты наивняшка, его могли так же легко обмануть, как и нас. Там за компами на видео от силы 10 пифуриков. Избранных. &lt;/span&gt;
+        &lt;span class=&quot;text&quot;&gt;Ириска, ты наивняшка, его могли также легко обмануть, как и нас. Там за компами на видео от силы 10 пифуриков. Избранных. &lt;/span&gt;
         &lt;span class=&quot;timestamp&quot;&gt;[9:09]&lt;/span&gt;
       &lt;/div&gt;
        &lt;div class=&quot;message-line user&quot;&gt;
@@ -5268,8 +5751,8 @@
                 &lt;span class=&quot;timestamp&quot;&gt;[9:12]&lt;/span&gt;
       &lt;/div&gt;
          &lt;div class=&quot;message-line user&quot;&gt;
-        &lt;span class=&quot;nick-user&quot;&gt;Ромашка:&lt;/span&gt;
-        &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+  &lt;span class=&quot;nick-user&quot;&gt;Ромашка:&lt;/span&gt;
+  &lt;span class=&quot;text&quot;&gt;⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⠀⠀⣿⣶⠀⠀⠀⢀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠱⡾⢖⣄⣦⣼⣀⣔⡸⡧⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -5285,8 +5768,9 @@
 ⠀⠀⠀⠀⢠⠏⠀⠐⣾⠂⠀⠀⢸⣥⣤⣵⠀⠀⠐⣺⡆⠀⠀⢣⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⢠⡧⡀⢀⢬⡀⢁⢄⣀⠿⠿⠿⠿⢇⢀⢌⠁⣨⢄⠀⡠⣣⠀⠀⠀⠀⠀
 ⠀⠀⢠⣿⣿⣮⣵⣿⣯⣿⣷⡝⠀⠀⠀⠀⠘⣵⣷⣭⣾⣷⣭⣾⣿⣷⠀⠀⠀⠀&lt;/span&gt;
-        &lt;span class=&quot;timestamp&quot;&gt;[9:13]]&lt;/span&gt;
-      &lt;/div&gt;
+  &lt;span class=&quot;timestamp&quot;&gt;[9:13]&lt;/span&gt;
+&lt;/div&gt;
+      &lt;div class=&quot;message-line user&quot;&gt;
          &lt;span class=&quot;nick-user&quot;&gt;Лева1992:&lt;/span&gt;
         &lt;span class=&quot;text&quot;&gt;Это что за букет?&lt;/span&gt;
         &lt;span class=&quot;timestamp&quot;&gt;[9:13]&lt;/span&gt;
@@ -5389,7 +5873,7 @@
 
 [[Развернуть карту]]
 
-</tw-passagedata><tw-passagedata pid="159" name="Вишенка на торте" tags="" position="14575,850" size="100,100">(text-color: #cd9f75)+ (font: &#39;Playfair Display&#39;)[
+</tw-passagedata><tw-passagedata pid="159" name="Вишенка на торте" tags="" position="14575,850" size="100,100">(text-color: #cd9f75)+ (font: &#39;Playfair Display&#39;)[&lt;div class=&quot;art-block&quot;&gt;
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠉⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣄⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠈⠻⡿⠿⠿⠿⠛⠛⠛⠛⠛⠛⠛⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
@@ -5412,7 +5896,8 @@
 ⣿⣿⣿⣿⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⣿⣿⣷⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣿⣿⣿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⢈⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣶⣶⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣶⣶⣶⣶⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿]
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣶⣶⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣶⣶⣶⣶⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿
+&lt;/div&gt;]
 
 [[Ой-ой, не так буквально! Нажмите сюда]] </tw-passagedata><tw-passagedata pid="160" name="Бонус" tags="" position="15725,1200" size="100,100">
 (text-color: #93c0ca)+ (font: &#39;Playfair Display&#39;)[//Привет, игрок! На связи Рохо.
@@ -5499,9 +5984,9 @@
 </tw-passagedata><tw-passagedata pid="169" name="Я хочу спросить вас. Чего хотите вы?" tags="" position="15125,875" size="100,100">
 (text-color: #cd9f75)+ (font: &#39;Playfair Display&#39;)[//— Мы с командой готовы всё починить и доработать систему Фифе до совершенства.//
 
-//Но! Только если вы хотите делиться информацией о себе. 
+//Но! Только, если вы хотите делиться информацией о себе. 
 
-Я не буду говорить вам о судьбе, я буду давать вам факты на основе аналитики. Вы увидите процентную вероятность тех или иных событий, если оно вам надо. //]
+Я не буду говорить вам о судьбе, я буду давать вам факты на основе аналитики. Вы увидите процентую вероятность тех или иных событий, если оно вам надо. //]
 
 
 [[А еще есть варианты?]]
@@ -5516,7 +6001,7 @@
 
 Жизнь в неизвестности похожа на приключение. Каждый день приносит сюрпризы. Это заставляет быть здесь и сейчас, обостряет чувства. 
 
-Не надо сверяться с планом. Его нет! 
+Не надо сверятся с планом. Его нет! 
 
 Ты всегда можешь начать с чистого листа, всегда можешь свернуть туда, где увидел что-то привлекательное, или кого-то..., — //Рохо повернул голову и подмигнул Кристине, на что она с улыбкой закатила глаза.
 
@@ -5536,7 +6021,7 @@
 //[[Именно поэтому...]]//</tw-passagedata><tw-passagedata pid="173" name="Именно поэтому..." tags="" position="15475,1100" size="100,100">
 (text-color: #cd9f75)+ (font: &#39;Playfair Display&#39;)[//— Мне симпатизирует вариант не ломать систему нашей Лжепифии до основания, а использовать её в меру. 
 
-Смотреть прогнозы с осознанием того, что в мире, где всё известно заранее, нет места чуду, случайной удаче или неожиданному повороту к лучшему…//]
+Смотреть прогнозы с осознанием того, что в мире, где всё известно заранее, нет места чуду, случайной удаче или неожиданному повороту к лучшему..//]
 
 
 [[Вопросов больше не было]]
@@ -5546,7 +6031,7 @@
 
 [[Толпа подхватывает слова Рохо]]
 </tw-passagedata><tw-passagedata pid="175" name="Затем Рохо обратился к пифурикам" tags="" position="14725,1175" size="100,100">
-(text-color: #D89DA0)+ (font: &#39;Playfair Display&#39;)[//— Что-то Фифе не верит в нашу миролюбивость, а? У нас с друзьями есть предложение. Может, выкурим её оттуда по-доброму? //
+(text-color: #D89DA0)+ (font: &#39;Playfair Display&#39;)[//— Что-то Фифе не верит в нашу миролюбивость, а? У нас с друзьями есть предложение. Может выкурим её оттуда по-доброму? //
 
 Гогот толпы растворился в единогласном «да!». Кто-то неуверенно крикнул: «А может её там нет?».]
 
@@ -5596,13 +6081,13 @@
 
 Если бы у меня был второй шанс, я поступила бы также, потому что верю, что без тропинок, освещаемых путеводной звездой, вы будете идти сквозь толщу вечной темноты. 
 
-Надеюсь, мой милый Рохо сможет соответствовать...// ]
+Надеюсь мой милый Рохо сможет соответствовать..// ]
 
 [[Она не договорила]]
 </tw-passagedata><tw-passagedata pid="180" name="Рохо проводил её взглядом и зашел в здание" tags="" position="15350,1200" size="100,100">
 (text-color: #D89DA0)+ (font: &#39;Playfair Display&#39;)[С каждым шагом Рохо мир менялся до неузнаваемости. 
 
-Старый порядок теперь падёт, но не будет разрушен до основания. Стекляшки будут стоять, но их сияющие фасады покроются растениями из питомника Кики. 
+Старый порядок теперь падёт, но не будет разрушен до основания. Стекляшки будут стоят, но их сияющие фасады покроются растениями из питомника Кики. 
 
 Фифе будет в изгнании, а её офис станет музеем, где будет работать Роза. Крикри будет настраивать систему умеренных прогнозов на день вперед.
 
@@ -5632,7 +6117,7 @@
 </tw-passagedata><tw-passagedata pid="183" name="Пришло время поговорить" tags="" position="14525,1675" size="100,100">(dialog: &quot;Пифури-парк. Рохо и Фифе на главной сцене.&quot;, &quot;Сказать, всё, что думаешь&quot;)
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Фифе была очень зла на Рохо, её мордочка] (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[п](text-color: #879865)+ (font: &#39;Playfair Display&#39;)[о](text-color: #82865B)+ (font: &#39;Playfair Display&#39;)[б](text-color: #7C7452)+ (font: &#39;Playfair Display&#39;)[а](text-color: #776248)+ (font: &#39;Playfair Display&#39;)[г](text-color: #71503E)+ (font: &#39;Playfair Display&#39;)[р](text-color: #6C3F35)+ (font: &#39;Playfair Display&#39;)[о](text-color: #71342E)+ (font: &#39;Playfair Display&#39;)[в](text-color: #762A28)+ (font: &#39;Playfair Display&#39;)[е](text-color:#7C1F22)+ (font: &#39;Playfair Display&#39;)[л](text-color: #81151B)+ (font: &#39;Playfair Display&#39;)[а](text-color: #860A15)+ (font: &#39;Playfair Display&#39;)[,] (text-color: #81151B)+ (font: &#39;Playfair Display&#39;)[к](text-color:#7C1F22)+ (font: &#39;Playfair Display&#39;)[о](text-color: #762A28)+ (font: &#39;Playfair Display&#39;)[г](text-color: #71342E)+ (font: &#39;Playfair Display&#39;)[д](text-color: #6C3F35)+ (font: &#39;Playfair Display&#39;)[а] (text-color: #71503E)+ (font: &#39;Playfair Display&#39;)[е](text-color: #776248)+ (font: &#39;Playfair Display&#39;)[ё] (text-color: #7C7452)+ (font: &#39;Playfair Display&#39;)[б](text-color: #82865B)+ (font: &#39;Playfair Display&#39;)[ы](text-color: #879865)+ (font: &#39;Playfair Display&#39;)[в](text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[ший протеже вышел на сцену. 
 
-//— Микрофоныподняла включены, —// протянула Роза из-за кулис, //— Можете начинать. Фифе?//]
+//— Микрофоны включены, —// протянула Роза из-за кулис, //— Можете начинать. Фифе?//]
 
 [[Дать Фифе начать]]
 
@@ -5725,7 +6210,7 @@
 [[Конец]] 
 
 [[Переиграть]] </tw-passagedata><tw-passagedata pid="192" name="Развернуть карту" tags="" position="13875,1850" size="100,100">(dialog: &quot;Я — карта, я — карта!&quot;, &quot;Посмотрим&quot;)
-(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[
+(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[&lt;div class=&quot;art-block&quot;&gt;
 ⠀⣭⣡⣯⣡⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣠⣠⡼⠚⠉⢽⣅⣰⡇⢷⠖⠛⠛⣽⣶⡀⡀⠀⠀⠀⠀⠀⠀⠀
 ⠐⠜⠲⠒⠛⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⢦⢤⣠⡾⠃⠀⠉⢀⠀⡀⢼⠚⠚⠁⠸⣦⣤⠬⠉⠩⢾⠿⡄⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⡼⣻⠀⠉⠁⡰⠂⠈⠉⠃⠀⠀⢡⠀⢀⠔⠋⠉⠈⢰⡀⠀⢰⣣⠀⠀⠀⠀⠀⠀
@@ -5739,10 +6224,10 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣻⣿⠿⠖⠶⢿⡉⢳⢫⠢⣀⡀⠀⢀⣸⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⠛⠲⠞⠉⠉⠉⠁⣜⡎⡰⠀⠉⠁⠙⢻⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⢣⢅⠇⠀⠀⠀⠀⠀⣟⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠀
-⣥⣤⣤⣤⣤⠀⠀⣤⣤⣤⣤⣤⣤⣤⡄⢠⢏⡼⡸⠀⠀⠀⠀⠀⢠⠙⣜⢧⣄⣀⠀⣀⣠⣤⣤⣤⣤⣤⣤⣤⣄⣤⣤⣤⣭]
+⣥⣤⣤⣤⣤⠀⠀⣤⣤⣤⣤⣤⣤⣤⡄⢠⢏⡼⡸⠀⠀⠀⠀⠀⢠⠙⣜⢧⣄⣀⠀⣀⣠⣤⣤⣤⣤⣤⣤⣤⣄⣤⣤⣤⣭&lt;/div&gt;]
 
 [[Странная карта!]]</tw-passagedata><tw-passagedata pid="193" name="Похоже на дерево..." tags="" position="14225,2000" size="100,100">
-(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Когда будут смотреть в свой навигатор, пусть ищут территорию, чьи очертания напоминают крону дерева. Именно эта линия границ и есть периметр заброшенного питомника. Ничего необычного! //— Кики пожал плечами и вышел из фургона, взяв лопату. 
+(text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[//— Когда будут смотреть в свой навигатор, пусть ищут территорию, чьи очертания напоминают крону дерева. Именно эта линия границ и есть периметр заброшенного питомника. Ничего необычного!, //— Кики пожал плечами и вышел из фургона, взяв лопату. 
 
 Рохо провел пальцем по бумаге, мечтательно произнеся: 
 
@@ -5784,7 +6269,7 @@
 [[Рохо кивнул Крикри]]</tw-passagedata><tw-passagedata pid="199" name="Рохо кивнул Крикри" tags="" position="15075,1825" size="100,100">
 (text-color: #8DAA6F)+ (font: &#39;Playfair Display&#39;)[Крикри стояла в толпе. По сигналу она отправила всем на мобильники фотографии и видео с территории питомника.
 
-//— Наша оранжерея уже превращается в пульсирующие легкие новой Пифурии. Она больше не «зона на периферии» или «заброшенный питомник», а город-сад. 
+//— Наша оранжерея уже превращается в пульсирующее легкие новой Пифурии. Она больше не «зона на периферии» или «заброшенный питомник», а город-сад. 
 
 Внутри царит порядок, пифурики работают с землей, создают мастерские. И я хочу, чтобы мы не прятались, чтобы это было законно. 
 
@@ -5823,12 +6308,12 @@
 
 Делаем так, чтобы алгоритмы, которые пытаются скорректировать ошибки, созданные саботажниками, начали замыкаться на себе и зависать. 
 
-Власть Фифе разрушится не от прямого удара, а от внутреннего коллапса, вызванного живым «вирусом», приближенной командой пифуриков, примкнувшей к Рохо. 
+Власть Фифе разрушится не от прямого удара, а от внутреннего коллапса, вызванного живым «вирусом», командой пифуриков, примкнувшей к Рохо. 
 
 Город погрузится в хаос, но именно этот хаос и станет отправной точкой новой главы в истории Пифурии.]
 
 [[Не слишком ли много Рохо на себя берет?]]</tw-passagedata><tw-passagedata pid="203" name="А еще есть варианты?" tags="" position="15100,650" size="100,100">
-(text-color: #cd9f75)+ (font: &#39;Playfair Display&#39;)[//— Или...
+(text-color: #cd9f75)+ (font: &#39;Playfair Display&#39;)[//—Или...
 
 Мы можем снести всё до основания и начать импровизировать без подушки безопасности в виде прогноза на день, месяц, год. //
 
@@ -5906,7 +6391,7 @@
 
 [[Рохо сделал шаг вперед к своему микрофону]]
 </tw-passagedata><tw-passagedata pid="213" name="Фифе перебила его" tags="" position="14775,1875" size="100,100">
-(text-color: #a388a0)+ (font: &#39;Playfair Display&#39;)[//— Это программный сбой, мы все списали на него. Дорогой, тебе явно надо расслабляться на каникулах вдали от возможности кому-то позвонить, написать, или выйти в эфир, —// съязвила Фифе, перебив и вызвав тихое щебетание и смешки в толпе, —// Эти твои фантазии до добра не доводят.//]
+(text-color: #a388a0)+ (font: &#39;Playfair Display&#39;)[//— Это програмный сбой, мы все списали на него. Дорогой, тебе явно надо расслабляться на каникулах вдали от возможности кому-то позвонить, написать или выйти в эфир, —// съязвила Фифе, перебив и вызвав тихое щебетание и смешки в толпе, —// Эти твои фантазии до добра не доводят.//]
 
 [[Фигушки, к добру]]</tw-passagedata><tw-passagedata pid="214" name="Если нити судьбы вывели тебя на Путь Бойца" tags="" position="15650,1400" size="100,100">
 (text-color: #93c0ca)+ (font: &#39;Playfair Display&#39;)[//Если нити судьбы вывели тебя на Путь Бойца
@@ -5955,7 +6440,7 @@
 [[Связаться с автором истории]] 
 </tw-passagedata><tw-passagedata pid="217" name="Фифе закатила глаза" tags="" position="15375,1775" size="100,100">(text-color: #a388a0)+ (font: &#39;Playfair Display&#39;)[//— О, Пифия! Пасть бы с мылом тебе помыть! Не надо говорить таких слов в приличном публичном обществе.//
 
-Затем она снова обратилась к публике:
+Затем она снова обратилась в публике:
 
 //—  Пифурики, спасибо за внимание! Увидимся завтра в 9:00 на экранах.//]
 
@@ -6028,7 +6513,7 @@
 
 Кристина сделала многозначительную паузу. 
 
-//—  Пифурики начинают сомневаться. Я бы, конечно, подлила масла зв огонь в чатике лично, как обычно, но не стала светиться.//]
+//—  Пифурики начинают сомневаться. Я бы, конечно, подлила масла в огонь в чатике лично, как обычно, но не стала светиться.//]
 
 
 //[[— Не помню тебя в чате...]]//</tw-passagedata><tw-passagedata pid="226" name="— Не помню тебя в чате..." tags="" position="14050,675" size="100,100">
